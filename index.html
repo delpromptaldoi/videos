@@ -41,7 +41,7 @@ footer{padding:0 24px 36px;font-size:13px;color:var(--muted)}
 </head>
 <body>
 <header><div class="in"><a href="https://delpromptaldoi.github.io/">← Portal del curso</a>
-<h1>Vídeos del curso</h1><p>Cuatro sesiones en 58 capítulos cortos. En abierto y con subtítulos.</p></div></header>
+<h1>Vídeos del curso</h1><p>Resumen locutado y creado con IA: cuatro sesiones en 58 capítulos cortos, con subtítulos. En cada sesión tienes también la clase completa del profesor.</p></div></header>
 <main>
 <div class="tabs" id="tabs" role="group" aria-label="Sesiones"></div>
 <div class="w"><div>
@@ -49,11 +49,14 @@ footer{padding:0 24px 36px;font-size:13px;color:var(--muted)}
 <p class="k" id="k"></p><h2 id="t"></h2>
 <div class="act"><button id="ant">← Anterior</button><button id="sig">Siguiente →</button>
 <label><input type="checkbox" id="seg" checked> Seguir con el siguiente capítulo</label>
+<a id="cla" target="_blank" rel="noopener">Clase completa en directo (YouTube)</a>
 <a id="pre">Presentación de la sesión</a><a id="des" download>Descargar el capítulo</a></div>
 </div><ol id="l"></ol></div>
 </main>
 <footer>Fernando Borrás Rocher · Locución con voz sintética. Los datos, exámenes y trabajos que aparecen son ficticios o públicos. Las respuestas de la IA son reales y pueden cambiar si las repites.</footer>
 <script>
+// grabación completa de cada sesión
+const Y=['MWAGRapd_QA','tpnDSNzpdpg','VHsoHOUVYk8','bFZXTHNCpWQ'];
 const $=i=>document.getElementById(i),C=['#1a1916','#1a4fd8','#126649','#6429a8'],m=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
 let D,s=0,c=0;
 function pon(a,b,play,url=true){
@@ -68,7 +71,7 @@ function pon(a,b,play,url=true){
   v.replaceChildren();v.src=f+'.mp4';const t=document.createElement('track');
   Object.assign(t,{kind:'subtitles',srclang:'es',label:'Español',src:f+'.vtt',default:visible});v.append(t);
   $('k').textContent=`Sesión ${s+1} · ${S.t} · Capítulo ${c+1} de ${S.c.length}`;$('t').textContent=x.t;
-  $('des').href=f+'.mp4';$('pre').href=`https://delpromptaldoi.github.io/sesion${s+1}/`;
+  $('des').href=f+'.mp4';$('cla').href=`https://www.youtube.com/watch?v=${Y[s]}&list=PLN4bxqvziwLM&index=${s+1}`;$('pre').href=`https://delpromptaldoi.github.io/sesion${s+1}/`;
   $('ant').disabled=!s&&!c;$('sig').disabled=s===D.length-1&&c===S.c.length-1;
   document.title=`${x.t} · Sesión ${s+1}`;
   if(url)history.replaceState(null,'',`?sesion=${s+1}&capitulo=${c+1}`);
