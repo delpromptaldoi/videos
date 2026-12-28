@@ -1,0 +1,197 @@
+WEBVTT
+
+1
+00:00:03.303 --> 00:00:07.316
+Tenemos los números. Ahora hay que escribirlos, y aquí se cuela lo que uno quería
+
+2
+00:00:07.346 --> 00:00:07.815
+encontrar.
+
+3
+00:00:08.225 --> 00:00:12.169
+Se revisaron setenta y dos ensayos clínicos cuyo resultado principal no era
+
+4
+00:00:12.199 --> 00:00:16.565
+significativo. En más de la mitad, las conclusiones del resumen lo presentaban como
+
+5
+00:00:16.595 --> 00:00:18.102
+si el tratamiento funcionara.
+
+6
+00:00:18.511 --> 00:00:22.123
+No hace falta mala fe. Pasa cuando quien escribe ya sabe lo que esperaba.
+
+7
+00:00:22.533 --> 00:00:26.481
+NarrativIA hace lo contrario: cuenta lo que dicen las tablas, y nada más.
+
+8
+00:00:31.092 --> 00:00:33.867
+La abro y subo el cuaderno que acabo de descargar de CuadernIA.
+
+9
+00:00:34.278 --> 00:00:38.147
+Reconoce cada salida: tablas, pruebas, modelos y figuras.
+
+10
+00:00:38.557 --> 00:00:42.917
+Y me pregunta cuáles entran en Resultados. No todo merece estar: las comprobaciones
+
+11
+00:00:42.947 --> 00:00:44.874
+intermedias se quedan en el cuaderno.
+
+12
+00:00:45.289 --> 00:00:49.968
+Lo que quede sin marcar no llegará al texto. Decídelo tú, con calma, mirando cada
+
+13
+00:00:49.998 --> 00:00:50.201
+una.
+
+14
+00:00:50.610 --> 00:00:55.496
+Después, el diseño del estudio. No es un trámite: con un estudio observacional, la
+
+15
+00:00:55.526 --> 00:00:57.774
+aplicación no permite lenguaje causal.
+
+16
+00:00:58.184 --> 00:01:00.496
+Escribo la pregunta y el resultado principal.
+
+17
+00:01:00.906 --> 00:01:05.457
+El estilo, Vancouver. Y dejo las rondas de corrección que vienen puestas: escribe,
+
+18
+00:01:05.487 --> 00:01:07.189
+un revisor lo lee y se corrige.
+
+19
+00:01:07.599 --> 00:01:08.194
+Redacto.
+
+20
+00:01:21.275 --> 00:01:25.506
+Primero extrae los hallazgos, luego escribe, y después el código busca cada cifra
+
+21
+00:01:25.536 --> 00:01:26.822
+del texto en el cuaderno.
+
+22
+00:01:27.232 --> 00:01:30.009
+Aquí está la sección, con sus tablas y sus figuras.
+
+23
+00:01:30.419 --> 00:01:35.074
+A la derecha, cuántas cifras están respaldadas y cuántas son dudosas. Las dudosas se
+
+24
+00:01:35.104 --> 00:01:36.133
+marcan en el texto.
+
+25
+00:01:36.543 --> 00:01:40.917
+Es muy distinto de pedir a un chat que redacte unos resultados. Aquí, un número sin
+
+26
+00:01:40.947 --> 00:01:41.606
+origen se ve.
+
+27
+00:01:42.016 --> 00:01:45.931
+Ahora te toca a ti. Lee frase a frase y busca dónde dice más de lo que permite el
+
+28
+00:01:45.961 --> 00:01:46.175
+dato.
+
+29
+00:01:46.585 --> 00:01:50.675
+Un ejemplo de mis pruebas. En una versión escribió que las mujeres desarrollaron
+
+30
+00:01:50.705 --> 00:01:54.950
+diabetes «durante los cinco años de seguimiento». ¿Recuerdas el aviso de CuadernIA?
+
+31
+00:01:54.980 --> 00:01:58.091
+En nuestros datos no hay fechas. Esa frase hay que cambiarla.
+
+32
+00:01:58.500 --> 00:02:02.997
+La cifra era correcta. Lo que sobraba era la interpretación. Eso no lo detecta un
+
+33
+00:02:03.027 --> 00:02:05.176
+comprobador de números: lo detectas tú.
+
+34
+00:02:05.586 --> 00:02:09.964
+Descargo el Word y, sobre todo, el JSON, para la aplicación siguiente.
+
+35
+00:02:12.149 --> 00:02:16.201
+¿Y quién firma? Las recomendaciones internacionales para revistas médicas son
+
+36
+00:02:16.231 --> 00:02:19.964
+claras: la IA no puede ser autora, porque no puede responder del texto.
+
+37
+00:02:20.375 --> 00:02:24.869
+Tú sí respondes. Y debes declarar cómo la has usado. Mira siempre la política de tu
+
+38
+00:02:24.899 --> 00:02:25.305
+revista.
+
+39
+00:02:26.820 --> 00:02:31.290
+Vamos a practicar con tres frases típicas de unos Resultados. Primera: «La glucosa
+
+40
+00:02:31.320 --> 00:02:34.253
+resultó ser un factor muy importante». ¿Cuánto es muy?
+
+41
+00:02:34.664 --> 00:02:39.458
+Mejor así: la medida, la unidad y el intervalo. Y «se asoció», no «influyó». Quien
+
+42
+00:02:39.488 --> 00:02:41.398
+lee ya decidirá si es importante.
+
+43
+00:02:41.809 --> 00:02:46.255
+Segunda: «La edad mostró una tendencia a la significación». Eso no existe. Da la
+
+44
+00:02:46.285 --> 00:02:49.724
+estimación y su intervalo, y deja que se vea la incertidumbre.
+
+45
+00:02:50.134 --> 00:02:54.332
+Tercera: «Como era de esperar, el modelo funcionó bien». Hay dos problemas: «como
+
+46
+00:02:54.362 --> 00:02:58.611
+era de esperar» es una opinión, que va en la Discusión, y «funcionó bien» no es un
+
+47
+00:02:58.641 --> 00:02:58.976
+número.
+
+48
+00:02:59.386 --> 00:03:03.225
+Haz esta prueba con tu último artículo: busca en los Resultados las palabras
+
+49
+00:03:03.255 --> 00:03:07.144
+«importante», «claramente» y «tendencia». Cada una es una frase por arreglar.

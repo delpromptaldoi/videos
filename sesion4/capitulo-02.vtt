@@ -1,0 +1,217 @@
+WEBVTT
+
+1
+00:00:03.309 --> 00:00:07.350
+Un buen encargo dice tres cosas. Y la tercera es la que casi todo el mundo olvida.
+
+2
+00:00:07.764 --> 00:00:12.638
+Qué recibe: lo que el estudiante escribe o pega. Un texto, unos datos, un caso.
+
+3
+00:00:13.049 --> 00:00:16.437
+Qué devuelve: cuántas partes, en qué orden y con qué extensión.
+
+4
+00:00:16.848 --> 00:00:21.655
+Y qué no debe hacer nunca. No dar la solución, no reescribir el trabajo, no opinar.
+
+5
+00:00:22.066 --> 00:00:26.374
+Mira el ejemplo malo: «una app de anatomía». Eso es un tema, no un encargo. La IA
+
+6
+00:00:26.404 --> 00:00:28.570
+rellenará el hueco con lo que le parezca.
+
+7
+00:00:28.980 --> 00:00:32.873
+El bueno recibe un caso clínico, devuelve tres preguntas con pistas graduadas y
+
+8
+00:00:32.903 --> 00:00:36.945
+nunca da el diagnóstico hasta que el estudiante lo propone. Ahí ya se ve la clase.
+
+9
+00:00:38.463 --> 00:00:42.895
+Practiquemos con cuatro materias. En Derecho, «una app de contratos» no dice nada.
+
+10
+00:00:43.306 --> 00:00:47.298
+Mejor: recibe una cláusula, devuelve dos lecturas opuestas y pregunta cuál
+
+11
+00:00:47.328 --> 00:00:50.993
+defenderías. Nunca dice cuál es la correcta antes de que argumentes.
+
+12
+00:00:51.402 --> 00:00:55.397
+En Historia: recibe un documento de la época y devuelve tres preguntas sobre quién
+
+13
+00:00:55.427 --> 00:00:57.557
+lo escribió, para quién y con qué intención.
+
+14
+00:00:57.968 --> 00:01:02.718
+¿Y qué no hace nunca? Resumir la fuente. Porque, si la resume, ya nadie la lee.
+
+15
+00:01:03.129 --> 00:01:07.355
+En Programación: recibe un código que falla y devuelve una pista sobre dónde mirar.
+
+16
+00:01:07.385 --> 00:01:09.098
+Nunca escribe el código arreglado.
+
+17
+00:01:09.508 --> 00:01:13.761
+Y en Idiomas: recibe una redacción y subraya hasta tres errores, con la regla.
+
+18
+00:01:13.791 --> 00:01:15.628
+Corregirlos le toca al estudiante.
+
+19
+00:01:16.039 --> 00:01:19.944
+¿Ves el patrón? La tercera línea es siempre lo que un buen profesor se calla para
+
+20
+00:01:19.974 --> 00:01:20.964
+que piense el alumno.
+
+21
+00:01:21.375 --> 00:01:25.711
+Voy a hacer una para mi materia, Bioestadística, con un problema que se atraganta
+
+22
+00:01:25.741 --> 00:01:26.519
+todos los años.
+
+23
+00:01:26.929 --> 00:01:30.610
+Una prueba detecta a ochenta de cada cien enfermos y se equivoca en diez de cada
+
+24
+00:01:30.640 --> 00:01:31.121
+cien sanos.
+
+25
+00:01:31.531 --> 00:01:35.651
+Un paciente da positivo. ¿Qué probabilidad hay de que esté enfermo? Piénsalo un
+
+26
+00:01:35.681 --> 00:01:36.071
+momento.
+
+27
+00:01:36.481 --> 00:01:40.934
+Lo que sale sin pensar es «ochenta por ciento». Y la respuesta es: depende. Depende
+
+28
+00:01:40.964 --> 00:01:42.879
+de cuánta gente tiene la enfermedad.
+
+29
+00:01:43.289 --> 00:01:47.802
+Si la tienen veinte de cada cien, un sesenta y siete por ciento. Si son cinco de
+
+30
+00:01:47.832 --> 00:01:52.403
+cada cien, baja al treinta. Y si son cinco de cada mil, se queda en un cuatro. La
+
+31
+00:01:52.433 --> 00:01:53.142
+misma prueba.
+
+32
+00:01:53.550 --> 00:01:57.657
+Explicarlo no basta: hay que equivocarse y ver por qué. Eso es lo que hará mi
+
+33
+00:01:57.687 --> 00:01:59.752
+aplicación. Se va a llamar PrevalencIA.
+
+34
+00:02:00.164 --> 00:02:04.206
+El encargo completo es este. Recibe una tabla de dos por dos y una prevalencia.
+
+35
+00:02:04.618 --> 00:02:08.381
+Antes de enseñar nada, pregunta qué espera el estudiante. Que se moje.
+
+36
+00:02:08.792 --> 00:02:13.533
+Después calcula. Y aquí hay una decisión importante: calcula el código, no la IA. La
+
+37
+00:02:13.563 --> 00:02:17.907
+IA es buena con las palabras; para dividir, una fórmula no se equivoca nunca.
+
+38
+00:02:18.319 --> 00:02:22.313
+La IA solo entra al final. Lee la interpretación del estudiante y le responde con
+
+39
+00:02:22.343 --> 00:02:23.555
+una pregunta y una pista.
+
+40
+00:02:23.967 --> 00:02:27.851
+Y los límites: nunca escribe la interpretación por él y nunca diagnostica a un
+
+41
+00:02:27.881 --> 00:02:28.553
+paciente real.
+
+42
+00:02:28.963 --> 00:02:33.327
+Para el vídeo este minuto. Escribe el tuyo con esas tres partes, aunque te salga
+
+43
+00:02:33.357 --> 00:02:35.195
+feo. Lo vas a necesitar enseguida.
+
+44
+00:02:35.605 --> 00:02:39.470
+Y si el tuyo ha quedado flojo, mira cómo se arregla uno. Este podría ser de
+
+45
+00:02:39.500 --> 00:02:42.793
+cualquiera: «quiero una app para que practiquen casos clínicos».
+
+46
+00:02:43.203 --> 00:02:47.598
+¿Quiénes? Estudiantes de tercero de Fisioterapia, la semana antes de empezar las
+
+47
+00:02:47.628 --> 00:02:50.584
+prácticas. Con eso la IA ya sabe qué vocabulario usar.
+
+48
+00:02:50.994 --> 00:02:55.288
+¿Qué hacen? «Practicar» no es un verbo que se vea. «Deciden qué explorar primero y
+
+49
+00:02:55.318 --> 00:02:56.449
+explican por qué», sí.
+
+50
+00:02:56.859 --> 00:03:00.897
+¿Qué reciben? No un «muy bien». Una pregunta sobre lo que han pasado por alto.
+
+51
+00:03:01.307 --> 00:03:03.213
+¿Y qué no hace? Dar el diagnóstico.
+
+52
+00:03:03.625 --> 00:03:07.711
+Han sido cuatro preguntas y ninguna era de informática. Si te cuesta responder
+
+53
+00:03:07.741 --> 00:03:11.722
+alguna, el problema no es la aplicación: es que la actividad todavía no está
+
+54
+00:03:11.752 --> 00:03:13.727
+pensada. Y es mejor descubrirlo ahora.

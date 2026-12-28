@@ -1,0 +1,229 @@
+WEBVTT
+
+1
+00:00:03.304 --> 00:00:07.708
+Vamos con la economía. Para saber cuánto cuesta un modelo, primero hay que conocer
+
+2
+00:00:07.738 --> 00:00:09.331
+su unidad de medida: el token.
+
+3
+00:00:09.742 --> 00:00:14.071
+El modelo no lee palabras completas. Trocea el texto en fragmentos: las palabras
+
+4
+00:00:14.101 --> 00:00:16.523
+cortas quedan enteras y las largas se parten.
+
+5
+00:00:16.933 --> 00:00:21.129
+Cada fragmento se convierte en números, de forma que los significados parecidos
+
+6
+00:00:21.159 --> 00:00:23.269
+quedan cerca. Con eso trabaja el modelo.
+
+7
+00:00:23.680 --> 00:00:29.040
+La regla práctica: una palabra en castellano son unos 1,3 tokens. Una página, unos
+
+8
+00:00:29.070 --> 00:00:29.763
+quinientos.
+
+9
+00:00:30.174 --> 00:00:32.319
+Se paga lo que envías y también lo que recibes.
+
+10
+00:00:32.730 --> 00:00:37.520
+La entrada, es decir, tus instrucciones y documentos, se procesa de golpe y es más
+
+11
+00:00:37.550 --> 00:00:37.931
+barata.
+
+12
+00:00:38.342 --> 00:00:41.627
+La salida se genera token a token y cuesta unas cinco veces más.
+
+13
+00:00:42.038 --> 00:00:46.444
+La consecuencia es sencilla: envía solo el material que hace falta y pide respuestas
+
+14
+00:00:46.474 --> 00:00:46.972
+concretas.
+
+15
+00:00:47.383 --> 00:00:51.219
+Esta es la tabla que conviene mirar antes de elegir. Son dólares por millón de
+
+16
+00:00:51.249 --> 00:00:53.548
+tokens: primero la entrada y después la salida.
+
+17
+00:00:53.960 --> 00:00:58.656
+En el escalón económico están GPT-6 Luna y Claude Haiku 5.5. Diez céntimos por un
+
+18
+00:00:58.686 --> 00:01:02.041
+millón de tokens de entrada, que son unas dos mil páginas.
+
+19
+00:01:02.452 --> 00:01:06.864
+Un detalle con Haiku: ese precio vale hasta cien mil tokens por petición. Por
+
+20
+00:01:06.894 --> 00:01:08.710
+encima, se multiplica por cinco.
+
+21
+00:01:09.121 --> 00:01:14.257
+En el escalón máximo están GPT-6.2 Astra y Claude Fable 5.2, a ocho y cuarenta
+
+22
+00:01:14.287 --> 00:01:14.787
+dólares.
+
+23
+00:01:15.197 --> 00:01:19.612
+Entre un extremo y otro, el precio cambia ochenta veces. Lo que cuesta dos céntimos
+
+24
+00:01:19.642 --> 00:01:23.093
+pasaría a costar un dólar sesenta. Tiene que valer mucho la pena.
+
+25
+00:01:23.505 --> 00:01:27.499
+Mi consejo: empieza por abajo y sube solo si el resultado no te convence.
+
+26
+00:01:27.910 --> 00:01:32.141
+Estos precios son de finales de noviembre de 2026 y cambian a menudo. Consulta
+
+27
+00:01:32.171 --> 00:01:33.890
+siempre la página del proveedor.
+
+28
+00:01:34.301 --> 00:01:38.927
+Pongámoslo en tareas nuestras, con esta calculadora. Resumir un artículo de veinte
+
+29
+00:01:38.957 --> 00:01:41.936
+páginas con el modelo económico cuesta 0,13 céntimos.
+
+30
+00:01:42.348 --> 00:01:45.468
+Con cinco dólares podrías resumir más de tres mil setecientos.
+
+31
+00:01:45.878 --> 00:01:49.686
+Evaluar un trabajo de fin de grado con tres evaluadores y una síntesis ronda el
+
+32
+00:01:49.716 --> 00:01:52.358
+céntimo. En nuestras pruebas reales salió por unos dos.
+
+33
+00:01:52.769 --> 00:01:57.519
+Doce exámenes distintos, de diez preguntas cada uno: 1,8 céntimos.
+
+34
+00:01:57.930 --> 00:02:02.290
+Y ahora una tarea que a mano no harías nunca: mejorar un proyecto en diez ciclos. La
+
+35
+00:02:02.320 --> 00:02:06.105
+IA lo evalúa, localiza el peor apartado, lo reescribe y vuelve a empezar.
+
+36
+00:02:06.516 --> 00:02:10.487
+Es como pasar diez rondas de revisión seguidas, por menos de siete céntimos.
+
+37
+00:02:10.897 --> 00:02:15.043
+Mira lo que ocurre si hago lo mismo con el modelo más caro: cinco dólares y medio.
+
+38
+00:02:15.073 --> 00:02:15.960
+El saldo no llega.
+
+39
+00:02:16.371 --> 00:02:20.492
+Es la misma tarea. Solo ha cambiado el modelo, y por eso elegirlo bien es tan
+
+40
+00:02:20.522 --> 00:02:21.085
+importante.
+
+41
+00:02:21.496 --> 00:02:25.560
+Este es el gasto real de una sesión entera de prácticas: tres céntimos de dólar.
+
+42
+00:02:25.970 --> 00:02:30.087
+Lo ves en el panel de uso de la plataforma. Míralo después de cada sesión: es la
+
+43
+00:02:30.117 --> 00:02:32.263
+mejor forma de perderle el miedo al coste.
+
+44
+00:02:32.674 --> 00:02:36.702
+Lo que sí puede vaciarte el saldo es un proceso en bucle o una clave filtrada. Un
+
+45
+00:02:36.732 --> 00:02:38.606
+proceso automático no sabe parar solo.
+
+46
+00:02:39.016 --> 00:02:43.204
+Para eso están el tope de gasto y la recarga automática apagada. Lo dejaremos puesto
+
+47
+00:02:43.234 --> 00:02:45.062
+en el último capítulo de esta sesión.
+
+48
+00:02:46.578 --> 00:02:50.781
+Y ahora la cuenta que de verdad te interesa: la de un curso entero. Uso las cifras
+
+49
+00:02:50.811 --> 00:02:53.000
+que acabas de ver, con el modelo económico.
+
+50
+00:02:53.411 --> 00:02:57.598
+Cuarenta trabajos evaluados, a dos céntimos cada uno: ochenta céntimos.
+
+51
+00:02:58.009 --> 00:03:00.576
+Doce exámenes distintos: dos céntimos.
+
+52
+00:03:00.986 --> 00:03:05.087
+Cien artículos resumidos para preparar un tema o un proyecto: trece céntimos.
+
+53
+00:03:05.497 --> 00:03:09.638
+En total, menos de un dólar. El dinero no es el freno. El freno es saber qué pedir y
+
+54
+00:03:09.668 --> 00:03:11.873
+tener tiempo para revisar lo que te devuelve.
+
+55
+00:03:12.283 --> 00:03:16.672
+Por eso, cuando calcules si algo te compensa, no cuentes los céntimos. Cuenta los
+
+56
+00:03:16.702 --> 00:03:21.253
+minutos que vas a tardar en comprobarlo. Si revisar cuesta más que hacerlo tú, hazlo
+
+57
+00:03:21.283 --> 00:03:21.417
+tú.

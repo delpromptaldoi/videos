@@ -1,0 +1,189 @@
+WEBVTT
+
+1
+00:00:03.068 --> 00:00:07.669
+Hemos dicho que un modelo solo elige la palabra siguiente. Vamos a comprobarlo de la
+
+2
+00:00:07.699 --> 00:00:10.536
+mejor manera: fabricando uno, aquí, en el navegador.
+
+3
+00:00:10.945 --> 00:00:15.442
+Esto es la Fábrica de Modelos. Arriba hay uno muy simple, que está escribiendo solo.
+
+4
+00:00:15.472 --> 00:00:18.783
+A la derecha ves las palabras candidatas, con su probabilidad.
+
+5
+00:00:19.193 --> 00:00:23.666
+Elige una, la añade y vuelve a empezar. Pero este solo cuenta repeticiones, y por
+
+6
+00:00:23.696 --> 00:00:25.000
+eso se pierde enseguida.
+
+7
+00:00:25.411 --> 00:00:30.172
+Etapa uno. Un ordenador no ve letras: ve números. Así que hay que trocear el texto,
+
+8
+00:00:30.202 --> 00:00:32.193
+y a cada trozo lo llamamos «token».
+
+9
+00:00:32.601 --> 00:00:36.800
+¿Cómo decide los trozos? Busca la pareja de símbolos que más se repite y la une.
+
+10
+00:00:36.830 --> 00:00:37.963
+Pulso una vez… y otra.
+
+11
+00:00:38.372 --> 00:00:42.945
+Hago diez de golpe. Mira cómo aparecen solos trozos cada vez más largos, que ya son
+
+12
+00:00:42.975 --> 00:00:45.828
+palabras. Nadie se los ha enseñado: salen de contar.
+
+13
+00:00:46.238 --> 00:00:49.278
+Quédate con esta idea, porque los tokens son lo que vas a pagar.
+
+14
+00:00:49.689 --> 00:00:54.318
+Etapa tres: entrenar. El mundo de este modelo son doce animales: dónde viven, qué
+
+15
+00:00:54.348 --> 00:00:57.481
+comen y qué saben hacer. Setenta y dos frases en total.
+
+16
+00:00:57.892 --> 00:01:02.170
+Entrenar es un examen que se corrige solo. Se tapa una palabra, el modelo la
+
+17
+00:01:02.200 --> 00:01:06.761
+adivina, se compara con la real y se ajustan un poquito todos sus números. Y así,
+
+18
+00:01:06.791 --> 00:01:07.611
+miles de veces.
+
+19
+00:01:08.021 --> 00:01:10.700
+Pulso, y se entrena de verdad, en mi ordenador.
+
+20
+00:01:11.109 --> 00:01:14.837
+La curva es el error. Baja muy rápido al principio y después se estanca. A la
+
+21
+00:01:14.867 --> 00:01:17.472
+derecha está lo que escribe el modelo en cada momento.
+
+22
+00:01:17.883 --> 00:01:22.426
+Ya está: unos segundos y treinta y dos mil parámetros. GPT-3 tenía ciento setenta y
+
+23
+00:01:22.456 --> 00:01:26.998
+cinco mil millones, y necesitó miles de tarjetas gráficas durante meses. El esquema
+
+24
+00:01:27.028 --> 00:01:27.659
+es el mismo.
+
+25
+00:01:28.073 --> 00:01:32.327
+Fíjate en las frases que escribe. Unas son ciertas. Pero, en una de mis pruebas,
+
+26
+00:01:32.357 --> 00:01:35.378
+dijo con la misma seguridad que el mono vive en la cueva.
+
+27
+00:01:35.787 --> 00:01:40.301
+Eso es una alucinación. El modelo no miente: combina palabras que encajan bien. La
+
+28
+00:01:40.331 --> 00:01:42.905
+frase es correcta como frase y falsa como dato.
+
+29
+00:01:43.316 --> 00:01:47.265
+Los modelos grandes hacen lo mismo. Fallan mucho menos, pero suenan igual de
+
+30
+00:01:47.295 --> 00:01:49.621
+convincentes cuando aciertan y cuando fallan.
+
+31
+00:01:50.032 --> 00:01:54.266
+Etapa cinco. Nuestro modelo sabe continuar textos, pero todavía no responde
+
+32
+00:01:54.296 --> 00:01:57.847
+preguntas. Si le pregunto dónde vive el oso, no sabe qué hacer.
+
+33
+00:01:58.258 --> 00:02:02.482
+Le enseño treinta y seis conversaciones de ejemplo. No le doy ningún dato nuevo:
+
+34
+00:02:02.512 --> 00:02:04.609
+solo el formato de pregunta y respuesta.
+
+35
+00:02:08.020 --> 00:02:12.615
+Y ahora contesta. Un paso parecido convirtió un generador de textos en un asistente
+
+36
+00:02:12.645 --> 00:02:13.339
+como ChatGPT.
+
+37
+00:02:13.750 --> 00:02:18.371
+Etapa seis: poner nota. El modelo escribe varias frases, alguien las puntúa y se
+
+38
+00:02:18.401 --> 00:02:19.649
+refuerzan las mejores.
+
+39
+00:02:20.059 --> 00:02:24.689
+Aquí el corrector lo escribes tú: premio si dice dónde vive, castigo si se enrolla.
+
+40
+00:02:24.719 --> 00:02:29.406
+En los modelos comerciales, ese criterio lo decide una empresa. Por eso unos son más
+
+41
+00:02:29.436 --> 00:02:32.437
+prudentes, otros más aduladores, y ninguno es neutral.
+
+42
+00:02:32.848 --> 00:02:36.672
+Y la última etapa responde a una duda muy frecuente. Cuando escribes en un chat no
+
+43
+00:02:36.702 --> 00:02:40.574
+estás entrenando nada: usas un modelo que ya está cerrado y que no aprende de ti en
+
+44
+00:02:40.604 --> 00:02:41.138
+ese momento.
+
+45
+00:02:41.496 --> 00:02:45.658
+Es un buen recurso para clase: en veinte minutos y sin fórmulas, tus estudiantes
+
+46
+00:02:45.688 --> 00:02:49.953
+entienden qué es y qué no es un modelo de lenguaje. Lo tienes en el catálogo, y no
+
+47
+00:02:49.983 --> 00:02:50.739
+necesita clave.

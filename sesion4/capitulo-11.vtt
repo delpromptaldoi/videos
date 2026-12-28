@@ -1,0 +1,153 @@
+WEBVTT
+
+1
+00:00:04.723 --> 00:00:09.545
+Los archivos están en GitHub, pero todavía no son una web. Si le pasaras este enlace
+
+2
+00:00:09.575 --> 00:00:12.549
+a un estudiante, vería código. Falta encender Pages.
+
+3
+00:00:12.960 --> 00:00:17.667
+Entra en «Settings», los ajustes del repositorio. En el menú de la izquierda, más
+
+4
+00:00:17.697 --> 00:00:18.837
+abajo, está «Pages».
+
+5
+00:00:19.247 --> 00:00:22.558
+Dice que está desactivado. En «Branch» pone «None», ninguna.
+
+6
+00:00:22.969 --> 00:00:27.450
+Lo abro y elijo «main». Es la rama principal, donde están los archivos que acabamos
+
+7
+00:00:27.480 --> 00:00:27.939
+de subir.
+
+8
+00:00:28.350 --> 00:00:32.913
+La carpeta se queda en «root», la raíz. Y pulso «Save». Este botón se olvida
+
+9
+00:00:32.943 --> 00:00:35.572
+constantemente: si no guardas, no pasa nada.
+
+10
+00:00:35.982 --> 00:00:39.270
+Arriba sale un aviso azul: guardado. Y ahora hay que esperar.
+
+11
+00:00:40.783 --> 00:00:45.612
+Esta es la parte que más angustia. Abres la dirección y sale un error 404. No has
+
+12
+00:00:45.642 --> 00:00:47.832
+hecho nada mal: se está construyendo.
+
+13
+00:00:48.241 --> 00:00:52.585
+Si a los diez minutos sigue igual, mira tres cosas. Que el archivo se llame
+
+14
+00:00:52.615 --> 00:00:54.043
+exactamente «index.html».
+
+15
+00:00:54.452 --> 00:00:56.714
+Que esté suelto, y no dentro de una carpeta.
+
+16
+00:00:57.124 --> 00:00:58.809
+Y que el repositorio sea público.
+
+17
+00:01:00.635 --> 00:01:04.818
+A mí me tardó un par de minutos. Recargo los ajustes y ahí está: «Your site is
+
+18
+00:01:04.848 --> 00:01:06.384
+live», tu web está en marcha.
+
+19
+00:01:07.596 --> 00:01:12.059
+Entro. Esta dirección funciona en cualquier ordenador del mundo, sin instalar nada y
+
+20
+00:01:12.089 --> 00:01:12.915
+sin registrarse.
+
+21
+00:01:13.326 --> 00:01:17.041
+Fíjate en que está hecha con tu usuario y con el nombre del repositorio. Por eso
+
+22
+00:01:17.071 --> 00:01:18.820
+insistí en que eligieras bien los dos.
+
+23
+00:01:19.230 --> 00:01:23.603
+Aunque la hayas probado en tu ordenador, pruébala aquí otra vez. Hago el recorrido
+
+24
+00:01:23.633 --> 00:01:26.396
+corto: empiezo, escribo mi estimación y la registro.
+
+25
+00:01:26.806 --> 00:01:31.645
+Continúo. Y el resultado: ochenta esperado, tres coma nueve real. Funciona.
+
+26
+00:01:32.054 --> 00:01:36.080
+Cambia el idioma, y tienes la versión en inglés para tus estudiantes de intercambio.
+
+27
+00:01:36.490 --> 00:01:40.802
+Y ábrela también en tu teléfono, porque tus estudiantes lo harán así. Si se lee bien
+
+28
+00:01:40.832 --> 00:01:43.748
+y los botones se pueden pulsar con el pulgar, está lista.
+
+29
+00:01:45.270 --> 00:01:48.089
+¿Cómo se la das a tus estudiantes? Hay tres maneras.
+
+30
+00:01:48.498 --> 00:01:52.842
+La más rápida, un código QR en una diapositiva. Chrome te lo hace desde el menú de
+
+31
+00:01:52.872 --> 00:01:53.375
+compartir.
+
+32
+00:01:53.785 --> 00:01:57.643
+Para que se quede, un enlace en el aula virtual. Pero no pongas solo el enlace:
+
+33
+00:01:57.673 --> 00:01:59.808
+escribe qué hay que hacer y cuánto se tarda.
+
+34
+00:02:00.218 --> 00:02:05.233
+Y si el aula no tiene conexión, reparte el archivo «index.html». Se abre con doble
+
+35
+00:02:05.263 --> 00:02:10.216
+clic. Los cálculos funcionan; las pistas de la IA, no, porque necesitan internet.
+
+36
+00:02:10.626 --> 00:02:14.753
+Un recordatorio: quien quiera las pistas de la IA necesita su propia clave. Sin
+
+37
+00:02:14.783 --> 00:02:19.172
+ella, puede hacer toda la práctica y ver un ejemplo de pista. Prepáralo así siempre:
+
+38
+00:02:19.202 --> 00:02:21.540
+que la aplicación sirva aunque no haya clave.

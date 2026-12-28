@@ -1,0 +1,305 @@
+WEBVTT
+
+1
+00:00:03.306 --> 00:00:07.605
+Ahora que sabes cómo funciona, vamos a hablarle bien. He preparado una página
+
+2
+00:00:07.635 --> 00:00:11.991
+sencilla: a la izquierda escribo y a la derecha responde GPT-6 Luna, el modelo
+
+3
+00:00:12.021 --> 00:00:14.071
+económico. Las respuestas son reales.
+
+4
+00:00:14.481 --> 00:00:18.337
+Empiezo como empieza casi todo el mundo: «Hazme unas preguntas de examen de
+
+5
+00:00:18.367 --> 00:00:19.010
+estadística».
+
+6
+00:00:24.805 --> 00:00:25.178
+Envío.
+
+7
+00:00:25.587 --> 00:00:29.971
+No está mal, pero no es mi examen. No sabe para quién es, ni qué he explicado, ni
+
+8
+00:00:30.001 --> 00:00:34.275
+cómo lo quiero. Ha rellenado los huecos con lo más probable: justo lo que hemos
+
+9
+00:00:34.305 --> 00:00:35.364
+visto en la fábrica.
+
+10
+00:00:35.776 --> 00:00:40.280
+Mismo modelo, mismo precio. Esta vez le doy lo que le daría a un compañero:
+
+11
+00:00:40.310 --> 00:00:42.638
+contexto, tarea, condiciones y formato.
+
+12
+00:00:43.049 --> 00:00:47.373
+El contexto dice qué han visto y qué no. La tarea lleva un verbo: interpretar. Las
+
+13
+00:00:47.403 --> 00:00:51.780
+condiciones evitan los defectos de siempre. Y el formato me ahorra trabajo después.
+
+14
+00:00:52.189 --> 00:00:52.562
+Envío.
+
+15
+00:00:55.878 --> 00:01:00.573
+La diferencia se ve. Hay una situación clínica, y cada opción falsa revela un error
+
+16
+00:01:00.603 --> 00:01:04.955
+distinto. Eso ya me sirve para dar clase. Aun así, rehaz las cuentas antes de
+
+17
+00:01:04.985 --> 00:01:05.410
+usarlas.
+
+18
+00:01:05.820 --> 00:01:09.281
+Y mira abajo: los tokens de entrada, los de salida y el coste.
+
+19
+00:01:09.690 --> 00:01:13.800
+Segunda prueba. Pido un ejemplo de variable ordinal en enfermería, que no sea el
+
+20
+00:01:13.830 --> 00:01:14.110
+dolor.
+
+21
+00:01:14.605 --> 00:01:17.983
+Leo la respuesta… y vuelvo a enviar exactamente el mismo texto.
+
+22
+00:01:20.099 --> 00:01:24.332
+Puede repetir la idea o cambiarla. Elige según probabilidades, así que no cuentes
+
+23
+00:01:24.362 --> 00:01:28.752
+con dos respuestas idénticas. Si vas a poner una nota con la IA, pregunta más de una
+
+24
+00:01:28.782 --> 00:01:29.489
+vez y compara.
+
+25
+00:01:29.901 --> 00:01:34.331
+Tercera prueba, la más importante. Le doy un texto y le pregunto algo que ese texto
+
+26
+00:01:34.361 --> 00:01:34.761
+no dice.
+
+27
+00:01:35.172 --> 00:01:39.742
+Las dos primeras frases son la clave: usa solo el texto, y tienes permiso para decir
+
+28
+00:01:39.772 --> 00:01:40.618
+que no lo sabes.
+
+29
+00:01:41.029 --> 00:01:41.402
+Envío.
+
+30
+00:01:44.726 --> 00:01:49.088
+«No está en el texto». Sin esa instrucción, lo normal es que te dé un número con
+
+31
+00:01:49.118 --> 00:01:53.590
+toda naturalidad, quizá correcto y quizá no. Las aplicaciones del curso hacen esto
+
+32
+00:01:53.620 --> 00:01:56.280
+por ti y, además, buscan la cita en tu documento.
+
+33
+00:01:56.691 --> 00:02:00.508
+Cuarta prueba. Cuando no sepas qué contexto dar, pídele que te pregunte.
+
+34
+00:02:00.918 --> 00:02:01.291
+Envío.
+
+35
+00:02:04.611 --> 00:02:08.752
+En vez de una respuesta genérica, tienes cuatro preguntas que quizá no te habías
+
+36
+00:02:08.782 --> 00:02:11.881
+hecho. Contéstalas, y la conversación empieza en otro nivel.
+
+37
+00:02:12.291 --> 00:02:16.925
+Hasta aquí, la técnica. Vamos con cuatro encargos de una semana normal. El primero:
+
+38
+00:02:16.955 --> 00:02:19.004
+revisar lo que escribe un estudiante.
+
+39
+00:02:19.414 --> 00:02:23.666
+Es el error más repetido en estadística. Y fíjate en el encargo: no le pido que lo
+
+40
+00:02:23.696 --> 00:02:26.486
+corrija, le pido una pregunta para que lo descubra él.
+
+41
+00:02:26.898 --> 00:02:27.270
+Envío.
+
+42
+00:02:30.606 --> 00:02:34.535
+Tienes el diagnóstico para ti y la pregunta para tu estudiante. Es la diferencia
+
+43
+00:02:34.565 --> 00:02:38.345
+entre dar la respuesta y enseñar. Esa misma idea la verás después en TutorIA.
+
+44
+00:02:38.755 --> 00:02:43.135
+Segundo encargo: ordenar información. Tengo un párrafo con los datos de tres grupos
+
+45
+00:02:43.165 --> 00:02:44.835
+de prácticas y quiero una tabla.
+
+46
+00:02:45.245 --> 00:02:49.453
+He dejado una trampa: del grupo B no se sabe cuántos aprobaron. Por eso le digo qué
+
+47
+00:02:49.483 --> 00:02:50.831
+hacer cuando falte un dato.
+
+48
+00:02:51.243 --> 00:02:51.615
+Envío.
+
+49
+00:02:54.944 --> 00:02:58.896
+En el grupo B ha puesto «falta». Bien: un número inventado dentro de una tabla
+
+50
+00:02:58.926 --> 00:03:00.530
+parece tan serio como los demás.
+
+51
+00:03:00.940 --> 00:03:05.093
+Pero mira los otros dos porcentajes: también dice «falta», y esos sí se podían
+
+52
+00:03:05.123 --> 00:03:09.543
+calcular. ¿Se ha equivocado? No, la culpa es mía. Le he dicho «no lo calcules» y me
+
+53
+00:03:09.573 --> 00:03:11.258
+ha obedecido al pie de la letra.
+
+54
+00:03:11.669 --> 00:03:15.851
+Quería decir «no supongas los datos que faltan», y he escrito otra cosa. Cuando una
+
+55
+00:03:15.881 --> 00:03:19.961
+respuesta te sorprenda, antes de enfadarte con la IA, vuelve a leer lo que le has
+
+56
+00:03:19.991 --> 00:03:20.316
+pedido.
+
+57
+00:03:20.727 --> 00:03:24.829
+La cuenta la hago yo: veinticuatro de treinta y dos es un setenta y cinco por
+
+58
+00:03:24.859 --> 00:03:27.136
+ciento, y veintiuno de treinta, un setenta.
+
+59
+00:03:27.550 --> 00:03:32.178
+Tercer encargo: una rúbrica. Y le pido niveles que se puedan ver, no adjetivos.
+
+60
+00:03:32.588 --> 00:03:36.736
+«Adecuado» no significa nada: para ti es una cosa y para tu compañero, otra. En
+
+61
+00:03:36.766 --> 00:03:39.487
+cambio, «mira al público y no lee» lo ve cualquiera.
+
+62
+00:03:39.898 --> 00:03:40.270
+Envío.
+
+63
+00:03:43.595 --> 00:03:48.050
+Léela con una pregunta en la cabeza: ¿dos profesores distintos pondrían la misma
+
+64
+00:03:48.080 --> 00:03:52.535
+nota con esto? Si la respuesta es sí, tienes una rúbrica. Si no, sigue afinando.
+
+65
+00:03:52.945 --> 00:03:56.453
+Y suma los pesos. Parece una broma, pero a veces no dan cien.
+
+66
+00:03:56.863 --> 00:04:01.472
+Y el cuarto, mi preferido: que te lleve la contraria. La IA tiende a darte la razón,
+
+67
+00:04:01.502 --> 00:04:03.018
+así que pídele lo contrario.
+
+68
+00:04:03.429 --> 00:04:03.802
+Envío.
+
+69
+00:04:07.120 --> 00:04:11.035
+Tres objeciones, y con cada una, algo que puedo comprobar. No me ha dado la
+
+70
+00:04:11.065 --> 00:04:15.138
+solución, pero ahora voy a la reunión del departamento con los deberes hechos.
+
+71
+00:04:15.549 --> 00:04:20.069
+Hazlo siempre antes de una decisión importante: un examen nuevo, un proyecto, un
+
+72
+00:04:20.099 --> 00:04:23.027
+artículo. Pide la crítica cuando aún estás a tiempo.
+
+73
+00:04:23.436 --> 00:04:28.135
+Resumo. Contexto, tarea con un verbo, condiciones y formato. Permiso para decir «no
+
+74
+00:04:28.165 --> 00:04:32.065
+lo sé». Que pregunte antes de responder. Y que te lleve la contraria.
+
+75
+00:04:32.475 --> 00:04:37.002
+¿Hay que escribir todo esto cada vez? No. Por eso existen las aplicaciones: el buen
+
+76
+00:04:37.032 --> 00:04:40.186
+prompt ya está escrito dentro. Veamos ahora cuánto cuesta.

@@ -1,0 +1,333 @@
+WEBVTT
+
+1
+00:00:03.302 --> 00:00:07.235
+¿Qué ocurre cuando escribes en un chat de IA? Toda la IA generativa empieza igual.
+
+2
+00:00:07.647 --> 00:00:12.349
+Lo que le pides, junto con el material que le das, se llama prompt. Es la entrada.
+
+3
+00:00:12.760 --> 00:00:14.920
+Lo que genera es la respuesta, o salida.
+
+4
+00:00:15.331 --> 00:00:19.349
+Le das los apuntes de un tema y le pides diez preguntas; o le das un resumen y le
+
+5
+00:00:19.379 --> 00:00:23.547
+pides una tabla. La calidad depende mucho de cómo lo pidas y de lo que le entregues.
+
+6
+00:00:23.577 --> 00:00:27.045
+Las aplicaciones del curso ya llevan esos prompts escritos y probados.
+
+7
+00:00:28.562 --> 00:00:33.161
+Aun así, conviene saber escribir un buen prompt, porque lo necesitarás para encargar
+
+8
+00:00:33.191 --> 00:00:35.310
+tu propia aplicación. Son cuatro ideas.
+
+9
+00:00:35.719 --> 00:00:40.004
+La primera, concreta. «Hazme preguntas de estadística» puede devolverte cualquier
+
+10
+00:00:40.034 --> 00:00:40.271
+cosa.
+
+11
+00:00:40.682 --> 00:00:45.243
+Compáralo con esto: quién eres, para qué estudiantes, cuántas preguntas, sobre qué
+
+12
+00:00:45.273 --> 00:00:48.714
+tema, con un caso clínico y con la explicación de cada opción.
+
+13
+00:00:49.124 --> 00:00:53.378
+La segunda, di el formato en que quieres la respuesta. Una tabla con sus columnas se
+
+14
+00:00:53.408 --> 00:00:55.417
+revisa mucho mejor que un texto corrido.
+
+15
+00:00:55.826 --> 00:01:00.378
+La tercera, dale tu material y limítalo a él. Y añade una frase que ahorra muchos
+
+16
+00:01:00.408 --> 00:01:03.036
+disgustos: «si algo no está en el texto, dilo».
+
+17
+00:01:03.447 --> 00:01:07.982
+Y la cuarta, desconfía. Pídele tres referencias con su DOI y comprueba si existen.
+
+18
+00:01:08.012 --> 00:01:11.657
+En la carpeta de la sesión tienes estos ejercicios para practicar.
+
+19
+00:01:12.668 --> 00:01:15.707
+¿Por qué puede fallar justo ahí? Por cómo funciona por dentro.
+
+20
+00:01:16.117 --> 00:01:19.896
+Esta es la idea más importante de la sesión: un modelo de lenguaje predice la
+
+21
+00:01:19.926 --> 00:01:20.786
+siguiente palabra.
+
+22
+00:01:21.196 --> 00:01:25.770
+Mira la frase. «Los pacientes con enfermedad renal crónica tienen mayor riesgo de…».
+
+23
+00:01:25.800 --> 00:01:30.208
+El modelo asigna una probabilidad a cada continuación. Estas son inventadas, para
+
+24
+00:01:30.238 --> 00:01:30.811
+ilustrarlo.
+
+25
+00:01:31.221 --> 00:01:33.300
+Lo más habitual es que elija la más probable.
+
+26
+00:01:33.710 --> 00:01:37.260
+Pero «mortalidad» también encaja, y la frase seguiría por otro camino.
+
+27
+00:01:37.670 --> 00:01:42.305
+Después añade la palabra y repite el paso, una y otra vez, hasta terminar el texto.
+
+28
+00:01:42.715 --> 00:01:47.269
+Fíjate en la consecuencia: el modelo no consulta una base de datos. Escribe lo que
+
+29
+00:01:47.299 --> 00:01:51.461
+resulta plausible. Por eso redacta con tanta soltura y, por lo mismo, puede
+
+30
+00:01:51.491 --> 00:01:53.584
+inventarse una cifra o una referencia.
+
+31
+00:01:53.995 --> 00:01:58.733
+La máquina te ayuda, pero no sustituye tu criterio. Lo que firmas, lo revisas tú.
+
+32
+00:01:59.144 --> 00:02:02.067
+¿Quién fabrica estos modelos? Hay tres grandes bloques.
+
+33
+00:02:02.477 --> 00:02:06.101
+Estados Unidos, con OpenAI, Google, Anthropic y xAI.
+
+34
+00:02:06.511 --> 00:02:11.714
+Europa, con Mistral, en Francia. Y China, con DeepSeek, Qwen, Kimi y otros.
+
+35
+00:02:12.124 --> 00:02:16.996
+Las aplicaciones del curso funcionan con OpenAI, Google y Anthropic. En la práctica
+
+36
+00:02:17.026 --> 00:02:17.941
+usaremos OpenAI.
+
+37
+00:02:18.350 --> 00:02:22.429
+El país importa, porque decide dónde se tratan tus datos y con qué garantías. Y
+
+38
+00:02:22.459 --> 00:02:26.538
+conviene pensar también en la dependencia: qué haríamos si mañana no pudiéramos
+
+39
+00:02:26.568 --> 00:02:26.955
+usarlos.
+
+40
+00:02:27.368 --> 00:02:31.643
+La pregunta habitual es cuál es el mejor. La respuesta cambia cada pocas semanas,
+
+41
+00:02:31.673 --> 00:02:32.918
+así que no la memorices.
+
+42
+00:02:33.327 --> 00:02:38.007
+Lo útil es saber qué se compara. Son tres cosas a la vez: la calidad, el tiempo y el
+
+43
+00:02:38.037 --> 00:02:38.343
+coste.
+
+44
+00:02:38.753 --> 00:02:43.156
+En esta misma batería de tareas, el coste va de sesenta céntimos a más de veintiséis
+
+45
+00:02:43.186 --> 00:02:45.372
+dólares: unas cuarenta y cuatro veces más.
+
+46
+00:02:45.782 --> 00:02:48.088
+También puedes elegir dónde se ejecuta el modelo.
+
+47
+00:02:48.498 --> 00:02:52.527
+Los modelos cerrados están en la nube. Son los más capaces y se paga por uso.
+
+48
+00:02:52.883 --> 00:02:57.287
+Los abiertos te los puedes descargar con programas como Ollama. No pagas y los datos
+
+49
+00:02:57.317 --> 00:03:01.457
+no salen de tu equipo, pero en un ordenador normal solo caben modelos pequeños,
+
+50
+00:03:01.487 --> 00:03:02.671
+bastante menos capaces.
+
+51
+00:03:03.081 --> 00:03:07.228
+Aquí usaremos la nube, y protegeremos la privacidad anonimizando antes de enviar.
+
+52
+00:03:07.639 --> 00:03:12.133
+Y llegamos a la decisión que da sentido al curso: cómo pagar. Hay dos formas, y se
+
+53
+00:03:12.163 --> 00:03:13.016
+confunden mucho.
+
+54
+00:03:13.426 --> 00:03:17.959
+La suscripción es la aplicación de chat: unos veinte euros al mes, la uses mucho o
+
+55
+00:03:17.989 --> 00:03:21.020
+poco. Y cada tarea la haces a mano, copiando y pegando.
+
+56
+00:03:21.429 --> 00:03:25.574
+La clave de API es pago por uso. Pagas solo el texto que se procesa y, además,
+
+57
+00:03:25.604 --> 00:03:29.963
+conecta el modelo con aplicaciones que hacen el trabajo por pasos y lo comprueban.
+
+58
+00:03:30.374 --> 00:03:35.462
+Son productos distintos, con facturación separada. Si pagas ChatGPT Plus, para este
+
+59
+00:03:35.492 --> 00:03:37.743
+curso necesitas igualmente una clave.
+
+60
+00:03:38.154 --> 00:03:42.299
+Déjame explicarte por qué insisto tanto en esto. Nuestros estudiantes se quejan de
+
+61
+00:03:42.329 --> 00:03:46.422
+que no les enseñamos a trabajar con IA. Pero no podemos obligarles a pagar veinte
+
+62
+00:03:46.452 --> 00:03:47.084
+euros al mes.
+
+63
+00:03:47.494 --> 00:03:51.168
+Piensa en una universidad con treinta mil estudiantes. Con suscripciones es
+
+64
+00:03:51.198 --> 00:03:54.724
+inviable, y además abre una brecha entre quien puede pagarla y quien no.
+
+65
+00:03:55.135 --> 00:03:59.679
+Con una clave, cada estudiante paga solo lo que usa. En muchas asignaturas hablamos
+
+66
+00:03:59.709 --> 00:04:04.142
+de unos céntimos por práctica. Antes pagábamos fotocopias; hoy la fotocopia es el
+
+67
+00:04:04.172 --> 00:04:04.583
+cómputo.
+
+68
+00:04:04.994 --> 00:04:09.251
+¿Y qué es exactamente una API? La puerta por la que un programa habla con el modelo,
+
+69
+00:04:09.281 --> 00:04:12.414
+sin pasar por la web del chat. La clave identifica quién paga.
+
+70
+00:04:12.824 --> 00:04:17.295
+En tu navegador están la aplicación, que es un solo archivo, y tu clave, guardada
+
+71
+00:04:17.325 --> 00:04:17.795
+solo ahí.
+
+72
+00:04:18.205 --> 00:04:20.621
+El proveedor recibe la petición y te cobra el uso.
+
+73
+00:04:21.032 --> 00:04:24.772
+Y la respuesta vuelve a la aplicación, que la comprueba antes de enseñártela.
+
+74
+00:04:25.182 --> 00:04:29.578
+No hay ningún servidor del curso en medio. Nadie más ve tus documentos ni tu clave:
+
+75
+00:04:29.608 --> 00:04:30.165
+tampoco yo.
+
+76
+00:04:30.576 --> 00:04:32.257
+Quédate con estos tres escalones.
+
+77
+00:04:32.668 --> 00:04:36.130
+En el chat, tú preguntas, copias, pegas y compruebas.
+
+78
+00:04:36.540 --> 00:04:40.858
+En una aplicación, los pasos y los prompts están fijados, y hay comprobaciones
+
+79
+00:04:40.888 --> 00:04:44.982
+automáticas. Es una IA con raíles, y es lo que vamos a usar y a construir.
+
+80
+00:04:45.392 --> 00:04:49.109
+Y un agente decide él mismo los pasos, ejecuta código y se corrige.
+
+81
+00:04:49.519 --> 00:04:53.877
+Cuanta más autonomía le damos, más verificación hace falta. Y cuanto más usa el
+
+82
+00:04:53.907 --> 00:04:58.097
+modelo, más cuesta. Pero antes de hablar de precios, vamos a abrir la caja y
+
+83
+00:04:58.127 --> 00:04:59.152
+fabricar un modelo.

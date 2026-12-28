@@ -1,0 +1,301 @@
+WEBVTT
+
+1
+00:00:03.305 --> 00:00:07.691
+Todas las aplicaciones del curso, y también la que harás tú, son una página web en
+
+2
+00:00:07.721 --> 00:00:11.729
+un solo archivo. Se abre en el navegador, sin instalar nada y sin servidor.
+
+3
+00:00:12.138 --> 00:00:16.853
+Llevan dentro los prompts, los pasos y las comprobaciones. Solo falta la clave.
+
+4
+00:00:17.263 --> 00:00:21.434
+La IA propone y el código comprueba: las referencias se buscan en bases reales y las
+
+5
+00:00:21.464 --> 00:00:23.185
+cifras se contrastan con los datos.
+
+6
+00:00:23.596 --> 00:00:27.394
+Este será tu recorrido hasta el DOI. Describes tu aplicación en ForjaIA.
+
+7
+00:00:27.805 --> 00:00:32.228
+Obtienes un archivo HTML y lo subes a GitHub, que es un sitio donde se guardan y
+
+8
+00:00:32.258 --> 00:00:33.286
+publican proyectos.
+
+9
+00:00:33.697 --> 00:00:37.865
+GitHub Pages lo convierte gratis en una página web, con tu nombre de usuario en la
+
+10
+00:00:37.895 --> 00:00:38.377
+dirección.
+
+11
+00:00:38.787 --> 00:00:42.573
+Y Zenodo archiva la versión y le asigna un DOI permanente, ligado a tu ORCID.
+
+12
+00:00:42.984 --> 00:00:47.497
+Ya lo han hecho otros profesores: en ganadería, en estadística, en historia del
+
+13
+00:00:47.527 --> 00:00:50.775
+derecho o en urgencias. Ninguno necesitó saber programar.
+
+14
+00:00:51.787 --> 00:00:56.071
+Abro una para que veas el resultado. PraderIA, de un profesor de Ecuador, enseña
+
+15
+00:00:56.101 --> 00:00:57.257
+ganadería en pastoreo.
+
+16
+00:00:57.668 --> 00:01:02.070
+Es una asignatura convertida en una herramienta: con sus cálculos, sus actividades y
+
+17
+00:01:02.100 --> 00:01:06.342
+la IA como ayuda. Salió de un programa docente y de una conversación con ForjaIA.
+
+18
+00:01:07.354 --> 00:01:11.510
+Para publicar la tuya necesitarás una cuenta en GitHub y otra en Zenodo. No corre
+
+19
+00:01:11.540 --> 00:01:15.490
+prisa, porque son para la cuarta sesión, pero piensa ya el nombre de usuario.
+
+20
+00:01:15.900 --> 00:01:20.163
+Ese nombre formará parte de la dirección de todas tus aplicaciones. El mío es
+
+21
+00:01:20.193 --> 00:01:24.679
+fborrasumh: mi correo y mi universidad. Elige uno corto, serio y fácil de dictar.
+
+22
+00:01:25.090 --> 00:01:29.385
+Y si no tienes ORCID, créalo también: es gratis y vinculará tu nombre con el DOI. En
+
+23
+00:01:29.415 --> 00:01:32.011
+el portal tienes la guía de preparación de cuentas.
+
+24
+00:01:32.422 --> 00:01:36.209
+Vamos con la práctica de hoy, tu clave. Primero, las reglas.
+
+25
+00:01:36.618 --> 00:01:40.993
+Trátala como una tarjeta de crédito: nunca en un correo, en una diapositiva ni en un
+
+26
+00:01:41.023 --> 00:01:42.094
+documento compartido.
+
+27
+00:01:42.505 --> 00:01:45.161
+Ponle un tope de gasto, sin recarga automática.
+
+28
+00:01:45.571 --> 00:01:50.023
+Dale un nombre que la identifique. Y, si alguien la ve, bórrala y crea otra: es
+
+29
+00:01:50.053 --> 00:01:51.668
+gratis y se hace en segundos.
+
+30
+00:01:52.078 --> 00:01:56.320
+Lo mismo vale para tus estudiantes. No les des la tuya ni la de tu institución: cada
+
+31
+00:01:56.350 --> 00:01:58.557
+uno debe tener la suya y saber lo que gasta.
+
+32
+00:01:58.971 --> 00:02:03.704
+Paso uno. Entra en platform punto openai punto com. Es la plataforma de desarrollo,
+
+33
+00:02:03.734 --> 00:02:08.237
+no ChatGPT, aunque te sirve la misma cuenta. Te pedirá verificar el correo y el
+
+34
+00:02:08.267 --> 00:02:08.581
+móvil.
+
+35
+00:02:08.992 --> 00:02:13.961
+Paso dos. En «Settings», «Billing», añade un método de pago y carga el mínimo, cinco
+
+36
+00:02:13.991 --> 00:02:18.960
+dólares. Con los impuestos te cobrarán algo más. Sin saldo, la clave existe, pero no
+
+37
+00:02:18.990 --> 00:02:19.496
+responde.
+
+38
+00:02:19.906 --> 00:02:24.383
+Y comprueba que la recarga automática, «Auto recharge», está desactivada. Si un
+
+39
+00:02:24.413 --> 00:02:27.349
+proceso se descontrola, que pare al agotar el saldo.
+
+40
+00:02:27.760 --> 00:02:30.207
+Con cinco dólares tienes de sobra para todo el curso.
+
+41
+00:02:30.617 --> 00:02:34.979
+¿No puedes pagar en dólares? Hay un plan B: una clave gratuita de Gemini, en AI
+
+42
+00:02:35.009 --> 00:02:35.925
+Studio de Google.
+
+43
+00:02:36.335 --> 00:02:40.594
+Pero tiene un precio: según las condiciones de tu país, Google puede usar lo que
+
+44
+00:02:40.624 --> 00:02:44.936
+envías y pueden leerlo revisores. Úsala solo con los materiales de ejemplo, nunca
+
+45
+00:02:44.966 --> 00:02:46.491
+con trabajos ni datos reales.
+
+46
+00:02:46.901 --> 00:02:51.033
+Paso tres. En «Limits», pon un presupuesto mensual de cinco dólares y un aviso al
+
+47
+00:02:51.063 --> 00:02:51.855
+llegar a cuatro.
+
+48
+00:02:52.269 --> 00:02:56.594
+Paso cuatro. En «API keys», pulsa «Create new secret key» y ponle nombre. También
+
+49
+00:02:56.624 --> 00:02:58.315
+puedes darle fecha de caducidad.
+
+50
+00:02:58.726 --> 00:03:03.403
+Y atención: la clave se muestra una sola vez. Cópiala en ese momento y guárdala en
+
+51
+00:03:03.433 --> 00:03:08.052
+un lugar seguro, como tu gestor de contraseñas. Si la pierdes, no se recupera: se
+
+52
+00:03:08.082 --> 00:03:09.258
+borra y se crea otra.
+
+53
+00:03:13.454 --> 00:03:18.179
+Paso cinco: la pones en una aplicación. Abro Doctoralia, que usaremos en la tercera
+
+54
+00:03:18.209 --> 00:03:20.127
+sesión, y pulso el botón de la IA.
+
+55
+00:03:20.537 --> 00:03:25.055
+Aquí eliges el proveedor y pegas la clave. La mía ya está puesta, y aparece oculta.
+
+56
+00:03:25.465 --> 00:03:30.703
+Aquí eliges el modelo. Por defecto, GPT-6 Luna, el económico. Déjalo así.
+
+57
+00:03:31.113 --> 00:03:35.462
+La clave se guarda solo en este navegador, y sirve para todas las aplicaciones del
+
+58
+00:03:35.492 --> 00:03:39.840
+catálogo: la pones una vez y ya está. Si cambias de ordenador, tendrás que pegarla
+
+59
+00:03:39.870 --> 00:03:40.320
+de nuevo.
+
+60
+00:03:42.502 --> 00:03:46.364
+Si te aparece «insufficient quota», falta saldo. Y si dice que la clave es
+
+61
+00:03:46.394 --> 00:03:49.941
+incorrecta, casi siempre es un espacio que se ha colado al copiarla.
+
+62
+00:03:50.356 --> 00:03:55.025
+Y paso seis: escribe tu ficha. Tienes la plantilla en los materiales de la sesión.
+
+63
+00:03:55.434 --> 00:04:00.166
+Tu asignatura, para la segunda sesión. Tu línea de investigación, para la tercera.
+
+64
+00:04:00.576 --> 00:04:04.926
+Y tu idea de aplicación: qué recibe, qué devuelve y qué no debe hacer nunca. Lo más
+
+65
+00:04:04.956 --> 00:04:08.356
+fácil es partir de tu asignatura, porque es lo que mejor conoces.
+
+66
+00:04:08.766 --> 00:04:12.888
+Piensa también que ahora puedes pedir cosas que antes no podías corregir. No hace
+
+67
+00:04:12.918 --> 00:04:16.066
+falta que repitas la asignatura de siempre: puedes repensarla.
+
+68
+00:04:16.477 --> 00:04:20.890
+Para la segunda sesión, ten a mano, y sin datos personales, la guía docente, los
+
+69
+00:04:20.920 --> 00:04:25.499
+apuntes de un tema, dos o tres exámenes anteriores y un trabajo de fin de grado con
+
+70
+00:04:25.529 --> 00:04:26.110
+su rúbrica.
+
+71
+00:04:26.521 --> 00:04:30.194
+Si no los tienes, en el portal hay materiales de ejemplo para todas las
+
+72
+00:04:30.224 --> 00:04:30.871
+aplicaciones.
+
+73
+00:04:31.281 --> 00:04:35.571
+Y si solo recuerdas una frase de hoy, que sea esta: la IA propone, el código
+
+74
+00:04:35.601 --> 00:04:36.878
+comprueba y tú decides.
+
+75
+00:04:37.288 --> 00:04:40.784
+En el último capítulo respondo las preguntas que más se repiten en clase.

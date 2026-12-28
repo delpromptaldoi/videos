@@ -1,0 +1,157 @@
+WEBVTT
+
+1
+00:00:03.305 --> 00:00:07.357
+¿Por qué insisto tanto en dejar rastro? Por este estudio. Veintinueve equipos de
+
+2
+00:00:07.387 --> 00:00:11.642
+analistas recibieron los mismos datos y la misma pregunta: si los árbitros sacan más
+
+3
+00:00:11.672 --> 00:00:14.192
+tarjetas rojas a los jugadores de piel más oscura.
+
+4
+00:00:14.601 --> 00:00:17.668
+Veinte equipos dijeron que sí. Nueve no encontraron nada.
+
+5
+00:00:18.080 --> 00:00:22.622
+Nadie hizo trampa, y todos sabían lo que hacían. Pero eligieron variables y modelos
+
+6
+00:00:22.652 --> 00:00:24.826
+distintos: hubo veintiuna combinaciones.
+
+7
+00:00:25.238 --> 00:00:29.898
+No existe «el» análisis. Existe el tuyo, con tus decisiones. Por eso tienen que
+
+8
+00:00:29.928 --> 00:00:30.788
+estar escritas.
+
+9
+00:00:31.199 --> 00:00:35.477
+Y no basta con compartir el archivo. Se analizaron más de ochocientos mil cuadernos
+
+10
+00:00:35.507 --> 00:00:39.837
+publicados en GitHub, y solo un cuatro por ciento reproducía sus propios resultados.
+
+11
+00:00:40.249 --> 00:00:43.431
+Ejecuta siempre el tuyo de principio a fin antes de darlo por bueno.
+
+12
+00:00:43.843 --> 00:00:48.060
+El segundo motivo es más serio. Un editor de la revista Anaesthesia examinó más de
+
+13
+00:00:48.090 --> 00:00:49.045
+quinientos ensayos.
+
+14
+00:00:49.457 --> 00:00:53.885
+Mirando solo las tablas, detectó datos falsos en el dos por ciento. Cuando pudo ver
+
+15
+00:00:53.915 --> 00:00:56.678
+los datos de cada paciente, en el cuarenta y cuatro.
+
+16
+00:00:57.090 --> 00:01:01.818
+Ojo con esa cifra: solía pedir los datos cuando ya sospechaba. Pero la idea queda
+
+17
+00:01:01.848 --> 00:01:03.639
+clara: sin los datos, no se ve.
+
+18
+00:01:04.049 --> 00:01:08.184
+Y la IA lo complica. Hoy genera conjuntos de datos clínicos ficticios que pueden
+
+19
+00:01:08.214 --> 00:01:09.902
+pasar las pruebas de fabricación.
+
+20
+00:01:11.427 --> 00:01:13.561
+¿Qué hacemos? Tres cosas sencillas.
+
+21
+00:01:13.973 --> 00:01:18.863
+Si simulas, dilo. Simular para planificar un estudio o para enseñar es perfectamente
+
+22
+00:01:18.893 --> 00:01:19.391
+legítimo.
+
+23
+00:01:19.802 --> 00:01:23.619
+Comparte el cuaderno y, si la ley y la ética lo permiten, los datos.
+
+24
+00:01:24.030 --> 00:01:28.013
+Y que cada cifra de tu artículo salga de una celda que se ejecuta. Si no puedes
+
+25
+00:01:28.043 --> 00:01:30.603
+decir de dónde sale un número, ese número no entra.
+
+26
+00:01:31.017 --> 00:01:34.998
+Y antes de escribir los resultados, aprende a leer el número. Los errores más
+
+27
+00:01:35.028 --> 00:01:36.092
+frecuentes son estos.
+
+28
+00:01:36.503 --> 00:01:41.612
+Esta es la lectura correcta: por cada diez miligramos más, la odds se multiplica por
+
+29
+00:01:41.642 --> 00:01:44.121
+1,42, con las demás variables constantes.
+
+30
+00:01:44.532 --> 00:01:48.860
+Primer error: llamarlo riesgo. La odds es el cociente entre los que tienen diabetes
+
+31
+00:01:48.890 --> 00:01:53.270
+y los que no. Si la enfermedad es rara, se parece al riesgo. Aquí la tiene más de un
+
+32
+00:01:53.300 --> 00:01:54.478
+tercio, y no se parece.
+
+33
+00:01:54.888 --> 00:01:59.789
+Segundo error: la causa. El modelo dice que van juntas. No dice que una produzca la
+
+34
+00:01:59.819 --> 00:02:00.086
+otra.
+
+35
+00:02:00.496 --> 00:02:04.867
+Y el tercero, el más disimulado: comparar odds ratios de variables con unidades
+
+36
+00:02:04.897 --> 00:02:09.491
+distintas. 1,42 por diez miligramos de glucosa no se puede comparar con 1,10 por un
+
+37
+00:02:09.521 --> 00:02:11.330
+punto de índice de masa corporal.
+
+38
+00:02:11.743 --> 00:02:16.075
+Cambia las unidades y cambia el número, aunque los datos sean los mismos. Si alguna
+
+39
+00:02:16.105 --> 00:02:19.019
+aplicación te escribe una de estas tres frases, bórrala.

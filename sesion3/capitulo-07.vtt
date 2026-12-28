@@ -1,0 +1,145 @@
+WEBVTT
+
+1
+00:00:03.309 --> 00:00:07.179
+El primer informe de una revista llega a los tres o cuatro meses. Y la mitad de lo
+
+2
+00:00:07.209 --> 00:00:08.987
+que dice se podía haber visto en casa.
+
+3
+00:00:09.400 --> 00:00:13.594
+¿Sirve la IA para eso? En casi cinco mil artículos compararon los comentarios de
+
+4
+00:00:13.624 --> 00:00:18.029
+GPT-4 con los de revisores humanos. Coincidía con ellos tanto como los humanos entre
+
+5
+00:00:18.059 --> 00:00:20.088
+sí: alrededor de un treinta por ciento.
+
+6
+00:00:20.499 --> 00:00:24.772
+Con dos límites: tiende a lo genérico, y le cuesta criticar a fondo el diseño del
+
+7
+00:00:24.802 --> 00:00:25.197
+estudio.
+
+8
+00:00:25.610 --> 00:00:29.164
+Así que su sitio es este: antes de enviar, para quitar descuidos.
+
+9
+00:00:32.274 --> 00:00:37.136
+Abro RefinIA. Aquí subirías el Word de Manuscriptor. O un artículo tuyo escrito sin
+
+10
+00:00:37.166 --> 00:00:38.255
+IA: funciona igual.
+
+11
+00:00:38.666 --> 00:00:42.621
+Yo voy a subir un borrador corto del mismo estudio, en el que he escondido varios
+
+12
+00:00:42.651 --> 00:00:44.392
+errores. Así vemos cuáles encuentra.
+
+13
+00:00:48.032 --> 00:00:52.612
+Hay dos tipos de comprobación. Las exactas no usan IA: recalculan los valores p,
+
+14
+00:00:52.642 --> 00:00:56.933
+cuadran porcentajes y buscan las referencias en bases reales, incluidas las
+
+15
+00:00:56.963 --> 00:00:57.624
+retractadas.
+
+16
+00:00:58.034 --> 00:01:02.492
+Y las lentes: varios lectores de IA, cada uno con una manía. Los datos, el
+
+17
+00:01:02.522 --> 00:01:06.859
+razonamiento, el método, la coherencia interna, las citas y la claridad.
+
+18
+00:01:07.270 --> 00:01:07.819
+Reviso.
+
+19
+00:01:19.845 --> 00:01:22.808
+Al terminar, un filtro elimina lo repetido y lo dudoso.
+
+20
+00:01:23.220 --> 00:01:28.058
+A la izquierda, el texto. A la derecha, los comentarios, cada uno atado a la frase
+
+21
+00:01:28.088 --> 00:01:29.364
+exacta que lo provoca.
+
+22
+00:01:29.774 --> 00:01:35.147
+Este es de los que duelen. El resumen dice que el AUC es 0,91. Los resultados dicen
+
+23
+00:01:35.177 --> 00:01:39.899
+0,84. Un revisor lo ve en dos minutos, y deja de fiarse de todo lo demás.
+
+24
+00:01:40.308 --> 00:01:44.668
+Este otro es el error clásico: concluir que bajar la glucemia y el peso previene la
+
+25
+00:01:44.698 --> 00:01:48.053
+diabetes. Con un estudio observacional, eso no se puede afirmar.
+
+26
+00:01:48.465 --> 00:01:52.989
+Y este es más fino. ¿Cuándo se midió la glucosa, antes o después del diagnóstico? Si
+
+27
+00:01:53.019 --> 00:01:56.837
+sirvió para diagnosticar, el modelo está prediciendo algo que ya sabía.
+
+28
+00:01:57.248 --> 00:02:01.549
+Con cada comentario puedes ver la frase, pedir una explicación, resolverlo o
+
+29
+00:02:01.579 --> 00:02:05.651
+descartarlo. Descartar también es una decisión válida, si sabes por qué.
+
+30
+00:02:06.063 --> 00:02:10.295
+¿Lo ha encontrado todo? No. El borrador no explica qué pasó con los ceros, ni dice
+
+31
+00:02:10.325 --> 00:02:14.244
+que falta validar el modelo con otros pacientes. Que no salga en la lista no
+
+32
+00:02:14.274 --> 00:02:15.491
+significa que esté bien.
+
+33
+00:02:15.903 --> 00:02:20.515
+Exportas el informe, corriges tú el manuscrito y vuelves aquí. Con este botón subes
+
+34
+00:02:20.545 --> 00:02:24.821
+la versión nueva, y comprueba, comentario a comentario, si el problema sigue.
+
+35
+00:02:25.232 --> 00:02:29.031
+Podría haber hecho un botón de «arréglalo todo». No quise. No sabrías qué ha
+
+36
+00:02:29.061 --> 00:02:31.197
+cambiado ni por qué, y no aprenderías nada.

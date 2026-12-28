@@ -1,0 +1,249 @@
+WEBVTT
+
+1
+00:00:03.303 --> 00:00:07.946
+Si pides bibliografía a un chat, te puede devolver referencias falsas. Y no lo
+
+2
+00:00:07.976 --> 00:00:11.601
+parecen: tienen autores, revista, año y un formato impecable.
+
+3
+00:00:12.010 --> 00:00:16.360
+Se midió. Pidieron a tres modelos la bibliografía de once revisiones sistemáticas.
+
+4
+00:00:16.770 --> 00:00:21.946
+El mejor de entonces, GPT-4, inventó más de una de cada cuatro. El peor, nueve de
+
+5
+00:00:21.976 --> 00:00:22.588
+cada diez.
+
+6
+00:00:22.998 --> 00:00:27.535
+Los modelos actuales inventan bastante menos, pero la razón de fondo no ha cambiado:
+
+7
+00:00:27.565 --> 00:00:30.743
+un modelo escribe texto plausible, no consulta un catálogo.
+
+8
+00:00:31.153 --> 00:00:35.515
+Y no presumamos demasiado. Casi un diecisiete por ciento de las citas en artículos
+
+9
+00:00:35.545 --> 00:00:39.049
+de medicina, hechas por personas, no dicen lo que el autor afirma.
+
+10
+00:00:39.463 --> 00:00:43.750
+Doctoralia trabaja al revés que un chat: primero busca artículos reales, y luego
+
+11
+00:00:43.780 --> 00:00:44.991
+escribe solo con ellos.
+
+12
+00:00:47.606 --> 00:00:48.001
+La abro.
+
+13
+00:00:48.412 --> 00:00:52.547
+Hay tres profundidades. La revisión estándar tarda unos veinte minutos. Para
+
+14
+00:00:52.577 --> 00:00:55.670
+enseñártela uso el borrador rápido, que tarda unos pocos.
+
+15
+00:00:56.079 --> 00:01:00.479
+Escribo el tema, tal como lo contaría a un colega: modelos de predicción de diabetes
+
+16
+00:01:00.509 --> 00:01:03.906
+con variables clínicas rutinarias, en poblaciones de alto riesgo.
+
+17
+00:01:04.316 --> 00:01:09.069
+El estilo de citas, Vancouver. Las palabras clave, en inglés, porque así están los
+
+18
+00:01:09.099 --> 00:01:10.935
+resúmenes en las bases de datos.
+
+19
+00:01:11.345 --> 00:01:15.682
+Y el alcance: qué priorizar y qué excluir. Es opcional, pero mejora mucho la
+
+20
+00:01:15.712 --> 00:01:16.199
+búsqueda.
+
+21
+00:01:16.609 --> 00:01:21.586
+Siguiente: las fuentes. Primero, los años. Del 2000 al 2026.
+
+22
+00:01:23.319 --> 00:01:28.516
+Después, las bases: Semantic Scholar, PubMed, arXiv, OpenAlex y otras. Todas son
+
+23
+00:01:28.546 --> 00:01:32.306
+abiertas, y por eso la aplicación puede consultarlas sola.
+
+24
+00:01:32.716 --> 00:01:37.222
+¿Y Scopus, Web of Science o una base de tu país? Haz allí la búsqueda, expórtala en
+
+25
+00:01:37.252 --> 00:01:41.321
+formato RIS o BibTeX y súbela aquí. Yo añado unas referencias que ya tenía.
+
+26
+00:01:41.731 --> 00:01:46.355
+En el paso siguiente eliges la extensión y los agentes adicionales: detección de
+
+27
+00:01:46.385 --> 00:01:51.008
+huecos, análisis bibliométrico, exclusión de artículos retractados. Lo dejo como
+
+28
+00:01:51.038 --> 00:01:51.299
+está.
+
+29
+00:01:51.709 --> 00:01:56.132
+Arriba, en «Agentes y prompts», puedes leer y cambiar las instrucciones de cada uno.
+
+30
+00:01:56.162 --> 00:01:57.563
+Aquí no hay nada escondido.
+
+31
+00:01:57.974 --> 00:01:59.033
+Genero la revisión.
+
+32
+00:02:10.432 --> 00:02:14.345
+Con mi tema prepara varias consultas distintas y las lanza a todas las bases a la
+
+33
+00:02:14.375 --> 00:02:14.539
+vez.
+
+34
+00:02:14.949 --> 00:02:19.570
+Y se detiene aquí. Este es el corpus: los artículos que ha encontrado, con su año y
+
+35
+00:02:19.600 --> 00:02:23.101
+sus citas. Son reales. Todavía no se ha escrito ni una palabra.
+
+36
+00:02:23.511 --> 00:02:28.171
+Es tu primer control. Si hay cientos, tu pregunta es demasiado amplia. Si ves muchos
+
+37
+00:02:28.201 --> 00:02:31.465
+que no tienen que ver, cancela y ajusta las palabras clave.
+
+38
+00:02:31.875 --> 00:02:36.396
+Una limitación importante: trabaja con los resúmenes, no con el texto completo,
+
+39
+00:02:36.426 --> 00:02:38.470
+porque muchos artículos son de pago.
+
+40
+00:02:38.881 --> 00:02:43.256
+Continúo. Se queda con los más relevantes y extrae una ficha de cada uno. Luego
+
+41
+00:02:43.286 --> 00:02:46.100
+diseña la estructura, redacta y verifica las citas.
+
+42
+00:02:46.510 --> 00:02:49.200
+Son varios agentes en cadena. Yo salto la espera.
+
+43
+00:02:49.743 --> 00:02:50.604
+Abro el artículo.
+
+44
+00:02:52.443 --> 00:02:57.172
+Arriba, el resumen: treinta referencias citadas y todas las citas resueltas. Eso lo
+
+45
+00:02:57.202 --> 00:03:01.758
+comprueba el código, no la IA. Si el redactor escribe una cita que no está en el
+
+46
+00:03:01.788 --> 00:03:02.848
+corpus, se elimina.
+
+47
+00:03:03.258 --> 00:03:08.102
+Debajo, el texto, por secciones. Cada una se puede editar o pedir que se reescriba.
+
+48
+00:03:08.513 --> 00:03:13.547
+Al final, las referencias, con su DOI. Haz siempre esta prueba: elige una al azar,
+
+49
+00:03:13.577 --> 00:03:15.028
+ábrela y lee el resumen.
+
+50
+00:03:15.439 --> 00:03:20.107
+Porque hay dos preguntas distintas. ¿Existe la cita? Eso ya está comprobado. ¿Dice
+
+51
+00:03:20.137 --> 00:03:22.971
+lo que mi texto afirma? Eso tienes que mirarlo tú.
+
+52
+00:03:23.381 --> 00:03:27.760
+Para ayudarte está la auditoría. Aquí ves la densidad de citas, si alguna sección se
+
+53
+00:03:27.790 --> 00:03:31.749
+queda sin referencias y qué frases señaló el verificador por falta de apoyo.
+
+54
+00:03:32.160 --> 00:03:34.100
+Empieza tu revisión por esas frases.
+
+55
+00:03:34.511 --> 00:03:38.135
+Vuelvo al artículo para descargarlo. En Word, para trabajarlo.
+
+56
+00:03:38.545 --> 00:03:42.796
+Y en JSON, que es el archivo que necesitará Manuscriptor. No te lo olvides.
+
+57
+00:03:43.207 --> 00:03:46.959
+También puedes bajar las fichas de evidencia: una tabla con lo que dice cada
+
+58
+00:03:46.989 --> 00:03:49.298
+artículo. Para mí es lo más útil para estudiar.
+
+59
+00:03:50.309 --> 00:03:54.916
+Si tu área son las Humanidades, el Derecho o las Ciencias Sociales, usa Humanitas.
+
+60
+00:03:54.946 --> 00:03:58.421
+Funciona igual, pero busca en fuentes más propias de tu campo.
+
+61
+00:03:58.831 --> 00:04:03.099
+Y no entregues este texto tal cual. Es un mapa excelente de tu tema, hecho en
+
+62
+00:04:03.129 --> 00:04:06.727
+minutos. Ahora toca leer, quitar, añadir y escribirlo con tu voz.

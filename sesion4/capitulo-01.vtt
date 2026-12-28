@@ -1,0 +1,161 @@
+WEBVTT
+
+1
+00:00:03.302 --> 00:00:07.453
+Hola. Soy Fernando Borrás, y esta es la cuarta y última sesión de «Del prompt al
+
+2
+00:00:07.483 --> 00:00:11.477
+DOI». Hasta ahora has usado aplicaciones hechas por otros. Hoy haces la tuya.
+
+3
+00:00:11.889 --> 00:00:14.451
+Cuando termines tendrás tres cosas que ahora no tienes.
+
+4
+00:00:14.863 --> 00:00:19.821
+Una dirección pública. Tu aplicación, funcionando, en una web que puedes pasar a tus
+
+5
+00:00:19.851 --> 00:00:21.306
+estudiantes mañana mismo.
+
+6
+00:00:21.718 --> 00:00:26.266
+Un DOI: un identificador permanente, como el de tus artículos, con tu nombre y tu
+
+7
+00:00:26.296 --> 00:00:26.605
+ORCID.
+
+8
+00:00:27.016 --> 00:00:30.813
+Y una entrada en el catálogo del curso, para que la encuentren y la citen otros.
+
+9
+00:00:31.223 --> 00:00:35.611
+No es teoría. Todas estas son aplicaciones de asignaturas reales, hechas con sus
+
+10
+00:00:35.641 --> 00:00:37.378
+profesores y publicadas con DOI.
+
+11
+00:00:37.789 --> 00:00:42.942
+Hay de Medicina, Farmacia, Derecho, Periodismo, Economía o Terapia Ocupacional. Si
+
+12
+00:00:42.972 --> 00:00:46.103
+tu materia no es técnica, esto también es para ti.
+
+13
+00:00:47.112 --> 00:00:51.492
+Entro en una. FamilIA, de Medicina de Familia. La hemos hecho entre muchos
+
+14
+00:00:51.522 --> 00:00:54.173
+profesores, y aquí están todos, con su ORCID.
+
+15
+00:00:54.584 --> 00:00:59.234
+En la consulta hay treinta pacientes simulados. Carmen viene «para las recetas».
+
+16
+00:00:59.264 --> 00:01:01.633
+Antonio, camionero, exige un antibiótico.
+
+17
+00:01:02.043 --> 00:01:06.249
+Hay conversaciones difíciles, acompañantes que interrumpen y malas noticias. El
+
+18
+00:01:06.279 --> 00:01:10.646
+estudiante habla, el paciente le contesta en voz alta y, al terminar, el código le
+
+19
+00:01:10.676 --> 00:01:13.702
+dice qué partes de la entrevista ha cubierto y cuáles no.
+
+20
+00:01:14.713 --> 00:01:19.713
+Otra muy distinta: InorgánicIA, de Química. Moléculas que giran y ejercicios sin fin
+
+21
+00:01:19.743 --> 00:01:23.306
+que corrige el código, no la IA. Funciona incluso sin clave.
+
+22
+00:01:23.715 --> 00:01:27.937
+Dos materias, dos maneras de aprender. Y las dos nacieron igual: con un encargo
+
+23
+00:01:27.967 --> 00:01:30.358
+escrito por alguien que conoce su asignatura.
+
+24
+00:01:31.872 --> 00:01:33.522
+El plan de hoy tiene cuatro partes.
+
+25
+00:01:33.932 --> 00:01:38.492
+Primero, el encargo. Es la parte que más importa, y no tiene nada de informática.
+
+26
+00:01:38.903 --> 00:01:41.725
+Después, ForjaIA lo convierte en una aplicación.
+
+27
+00:01:42.134 --> 00:01:44.909
+Luego intentamos romperla, que es la parte divertida.
+
+28
+00:01:45.318 --> 00:01:50.196
+Y al final la publicamos: en GitHub, con su página web, y en Zenodo, con su DOI.
+
+29
+00:01:50.606 --> 00:01:54.715
+Vas a verlo con una aplicación real, desde la primera frase hasta el DOI. Sin
+
+30
+00:01:54.745 --> 00:01:55.844
+saltarme los errores.
+
+31
+00:01:56.256 --> 00:02:00.660
+Antes de empezar, cinco palabras que vas a oír toda la sesión. Si las entiendes
+
+32
+00:02:00.690 --> 00:02:02.063
+ahora, lo demás es fácil.
+
+33
+00:02:02.473 --> 00:02:06.563
+HTML es el tipo de archivo que abre cualquier navegador. Tu aplicación entera va a
+
+34
+00:02:06.593 --> 00:02:09.476
+caber en uno solo, como quien guarda un documento de Word.
+
+35
+00:02:09.887 --> 00:02:13.948
+Un repositorio es una carpeta en internet con memoria: recuerda cada cambio y te
+
+36
+00:02:13.978 --> 00:02:14.868
+deja volver atrás.
+
+37
+00:02:15.277 --> 00:02:18.319
+Un «commit» es guardar un cambio con una nota que dice qué has tocado.
+
+38
+00:02:18.729 --> 00:02:22.677
+Una «release» es una versión cerrada, con su número. Como la edición de un libro.
+
+39
+00:02:23.088 --> 00:02:27.106
+Y el DOI es un número permanente para citarla. El mismo que llevan los artículos.
+
+40
+00:02:27.517 --> 00:02:31.140
+Ninguna es difícil. Lo que asusta es oírlas todas juntas y en inglés.

@@ -1,0 +1,129 @@
+WEBVTT
+
+1
+00:00:03.303 --> 00:00:07.091
+Te cuento algo que quizá no te has planteado. En las redes circulan prompts para
+
+2
+00:00:07.121 --> 00:00:10.765
+subir los exámenes de años anteriores y que la IA calcule qué va a caer en el
+
+3
+00:00:10.795 --> 00:00:11.147
+próximo.
+
+4
+00:00:11.558 --> 00:00:15.964
+No es hacer trampa: es analizar datos que ya tienen. Los exámenes se parecen entre
+
+5
+00:00:15.994 --> 00:00:20.023
+sí más de lo que creemos, y los estudiantes lo detectan antes que nosotros.
+
+6
+00:00:20.434 --> 00:00:24.940
+Así que vamos a hacer lo mismo que ellos, con una aplicación opcional: ConvocatorIA.
+
+7
+00:00:31.009 --> 00:00:34.110
+Me pongo en el lugar del estudiante. Escribo la asignatura.
+
+8
+00:00:34.519 --> 00:00:38.795
+Pego el temario oficial, con un tema por línea. Solo los temas: si se cuela un
+
+9
+00:00:38.825 --> 00:00:41.610
+título, contará como tema y estropeará el análisis.
+
+10
+00:00:42.020 --> 00:00:47.207
+Y subo seis exámenes, de 2022 a 2025. Cuantos más, mejor. Tú los tienes en una
+
+11
+00:00:47.237 --> 00:00:51.286
+carpeta, y el estudiante los tiene en un grupo de mensajería.
+
+12
+00:01:05.964 --> 00:01:09.973
+Analizo. La IA asigna cada pregunta a un tema, y el código comprueba que esa
+
+13
+00:01:10.003 --> 00:01:11.992
+pregunta está de verdad en ese examen.
+
+14
+00:01:12.402 --> 00:01:15.991
+Mira la tabla: los temas en filas y las convocatorias en columnas.
+
+15
+00:01:16.402 --> 00:01:21.364
+Pruebas diagnósticas ha salido en los seis exámenes. Los intervalos de confianza,
+
+16
+00:01:21.394 --> 00:01:22.843
+también. Bayes, también.
+
+17
+00:01:23.253 --> 00:01:27.661
+En cambio, la estadística descriptiva aparece un año sí y otro no. ¿Lo decidí yo?
+
+18
+00:01:27.691 --> 00:01:32.098
+No. Es un sesgo: preguntamos lo que nos parece importante, y no siempre nos damos
+
+19
+00:01:32.128 --> 00:01:33.797
+cuenta de lo que dejamos fuera.
+
+20
+00:01:34.208 --> 00:01:37.584
+Con eso calcula la probabilidad de cada tema en el próximo examen.
+
+21
+00:01:37.994 --> 00:01:42.223
+Y ahora lo que distingue a esta herramienta de un prompt de las redes: se examina a
+
+22
+00:01:42.253 --> 00:01:46.122
+sí misma. Esconde el último examen, lo predice con los anteriores y compara.
+
+23
+00:01:46.532 --> 00:01:51.189
+En este caso, acierta poco más que quien simplemente cuenta qué ha salido más veces.
+
+24
+00:01:51.219 --> 00:01:55.206
+Lo dice claramente: úsalo para ordenar prioridades, no como una certeza.
+
+25
+00:01:55.616 --> 00:01:59.840
+Seis exámenes son pocos datos. Con diez o quince, y un profesor muy fiel a sus
+
+26
+00:01:59.870 --> 00:02:04.040
+temas, el resultado cambia. En clase hubo asignaturas en las que cuatro temas
+
+27
+00:02:04.070 --> 00:02:06.712
+cubrían el ochenta y cinco por ciento del examen.
+
+28
+00:02:07.122 --> 00:02:10.277
+Con eso, la aplicación prepara un simulacro cronometrado…
+
+29
+00:02:10.687 --> 00:02:14.311
+… y un plan de estudio, día a día, que dedica más horas a lo que más cae.
+
+30
+00:02:14.722 --> 00:02:18.926
+Esto, bien usado, ayuda a aprender. El problema es que alguien pueda aprobar tu
+
+31
+00:02:18.956 --> 00:02:23.053
+asignatura sin haber abierto la mitad. ¿Qué hacemos? Lo vemos en el siguiente
+
+32
+00:02:23.083 --> 00:02:23.535
+capítulo.

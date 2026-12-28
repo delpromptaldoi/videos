@@ -1,0 +1,213 @@
+WEBVTT
+
+1
+00:00:03.310 --> 00:00:07.938
+Para terminar, respondo las preguntas que más se repiten. La primera: ¿quién paga la
+
+2
+00:00:07.968 --> 00:00:09.878
+IA, la universidad o el estudiante?
+
+3
+00:00:10.289 --> 00:00:14.349
+Mi reflexión es que, mientras discutimos quién la paga, pasan los años y la
+
+4
+00:00:14.379 --> 00:00:15.712
+tecnología se nos escapa.
+
+5
+00:00:16.125 --> 00:00:20.351
+Prueba con cinco dólares. Si la aplicación te aporta, volverás a poner saldo. Yo
+
+6
+00:00:20.381 --> 00:00:24.341
+mismo he gastado durante mucho tiempo unos cinco dólares cada varios meses.
+
+7
+00:00:24.750 --> 00:00:28.967
+Y recuerda que la misma clave sirve para todas las aplicaciones. Es como un
+
+8
+00:00:28.997 --> 00:00:30.835
+teléfono: si no llamas, no pagas.
+
+9
+00:00:31.247 --> 00:00:34.007
+Segunda: ¿usan lo que envío para entrenar sus modelos?
+
+10
+00:00:34.418 --> 00:00:38.694
+Con una clave de pago, por defecto no. El proveedor puede guardarlo un tiempo
+
+11
+00:00:38.724 --> 00:00:43.110
+limitado para detectar usos indebidos: en OpenAI, por lo general, hasta treinta
+
+12
+00:00:43.140 --> 00:00:43.390
+días.
+
+13
+00:00:43.802 --> 00:00:48.025
+La excepción es la clave gratuita de Gemini, según el país. Y en cualquier caso,
+
+14
+00:00:48.055 --> 00:00:52.172
+anonimiza antes de enviar. Lo que no sale de tu ordenador no se puede filtrar.
+
+15
+00:00:52.585 --> 00:00:55.970
+Tercera: ¿puede la propia aplicación quitar los datos personales?
+
+16
+00:00:56.384 --> 00:01:00.378
+Varias lo intentan. Antes de enviar te muestran el texto y te dicen cuántos datos
+
+17
+00:01:00.408 --> 00:01:03.061
+han enmascarado. Pero ningún filtro lo encuentra todo.
+
+18
+00:01:03.470 --> 00:01:08.042
+Por eso insisto en organizarlo desde el principio: los datos personales, solo en la
+
+19
+00:01:08.072 --> 00:01:10.538
+primera página. La quitas y revisas el resto.
+
+20
+00:01:10.950 --> 00:01:15.140
+Cuarta: ¿esto no es lo mismo que un chat personalizado, como un GPT o una Gem de
+
+21
+00:01:15.170 --> 00:01:15.509
+Gemini?
+
+22
+00:01:15.920 --> 00:01:20.007
+Se parece, porque ambos llevan instrucciones preparadas. La diferencia es que tu
+
+23
+00:01:20.037 --> 00:01:24.074
+aplicación es un archivo tuyo, que puedes publicar donde quieras, y que te deja
+
+24
+00:01:24.104 --> 00:01:25.773
+cambiar de proveedor y de modelo.
+
+25
+00:01:26.184 --> 00:01:30.808
+Y, sobre todo, hay código que comprueba lo que la IA devuelve: busca una cita en el
+
+26
+00:01:30.838 --> 00:01:35.518
+texto, suma unos pesos o verifica un DOI. En un chat, esa comprobación la haces tú a
+
+27
+00:01:35.548 --> 00:01:35.798
+mano.
+
+28
+00:01:36.210 --> 00:01:40.374
+Quinta: si preparo una lección, ¿mis estudiantes también necesitan clave?
+
+29
+00:01:40.786 --> 00:01:45.034
+Depende de la aplicación. Una lección de TutorIA ya preparada funciona en modo
+
+30
+00:01:45.064 --> 00:01:48.927
+práctica sin clave. Para que la IA dialogue con ellos, sí la necesitan.
+
+31
+00:01:49.338 --> 00:01:53.592
+Lo que nunca debes hacer es compartir la tuya. Sería como prestar tu teléfono a toda
+
+32
+00:01:53.622 --> 00:01:54.051
+la clase.
+
+33
+00:01:54.463 --> 00:01:56.966
+Sexta: con tantos modelos, ¿cuál elijo?
+
+34
+00:01:57.378 --> 00:02:01.907
+Empieza por el más barato. Para resumir, reescribir o crear preguntas suele bastar.
+
+35
+00:02:02.319 --> 00:02:06.334
+Y sube de modelo solo si falla en lo tuyo. Que otro sea mejor en matemáticas no
+
+36
+00:02:06.364 --> 00:02:09.100
+significa que lo sea corrigiendo comentarios de texto.
+
+37
+00:02:09.513 --> 00:02:14.027
+¿Cómo lo sabes? Con tres casos de los que ya conoces la respuesta: uno fácil, uno
+
+38
+00:02:14.057 --> 00:02:18.684
+normal y uno con trampa. Pásalos por los dos modelos y compara. Son diez minutos, y
+
+39
+00:02:18.714 --> 00:02:20.760
+vale más que cualquier clasificación.
+
+40
+00:02:21.172 --> 00:02:24.350
+Séptima: ¿y si la IA se equivoca delante de mis estudiantes?
+
+41
+00:02:24.762 --> 00:02:26.998
+Se va a equivocar, así que cuenta con ello.
+
+42
+00:02:27.412 --> 00:02:31.714
+Y aprovéchalo. Proyecta una respuesta con un fallo y pregunta: ¿dónde está el error?
+
+43
+00:02:31.744 --> 00:02:35.581
+Para encontrarlo hay que saber la materia, y además es más divertido que un
+
+44
+00:02:35.611 --> 00:02:36.458
+ejercicio normal.
+
+45
+00:02:36.869 --> 00:02:41.590
+Lo preocupante no es que falle. Es que nadie se dé cuenta. Por eso, en este curso,
+
+46
+00:02:41.620 --> 00:02:44.602
+verificar no es un consejo: es la mitad del trabajo.
+
+47
+00:02:45.013 --> 00:02:48.485
+Y la última: ¿necesito saber programar para hacer mi aplicación?
+
+48
+00:02:48.897 --> 00:02:52.834
+No. El código lo escribe la IA. Lo que sí necesitas es conocer bien tu materia,
+
+49
+00:02:52.864 --> 00:02:56.399
+saber qué quieres que aprendan tus estudiantes y qué hay que comprobar.
+
+50
+00:02:56.812 --> 00:03:00.914
+Por eso suelo decir que la IA es para gente despierta: hace falta saber para hacer
+
+51
+00:03:00.944 --> 00:03:02.880
+una buena pregunta. Y eso ya lo tienes.
+
+52
+00:03:03.292 --> 00:03:07.855
+Prepara tu clave y tu ficha. Nos vemos en la segunda sesión, con tu asignatura por
+
+53
+00:03:07.885 --> 00:03:08.304
+delante.

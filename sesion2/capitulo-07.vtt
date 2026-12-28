@@ -1,0 +1,221 @@
+WEBVTT
+
+1
+00:00:03.305 --> 00:00:07.540
+Primero, los datos. En una facultad de Medicina de Berlín midieron la proporción de
+
+2
+00:00:07.570 --> 00:00:09.595
+aciertos según el origen de la pregunta.
+
+3
+00:00:10.006 --> 00:00:14.794
+Preguntas nuevas: sesenta y seis por ciento de aciertos. Preguntas reutilizadas y ya
+
+4
+00:00:14.824 --> 00:00:17.432
+conocidas por los estudiantes: ochenta y tres.
+
+5
+00:00:17.842 --> 00:00:20.502
+Eso no es aprender más: es reconocer la pregunta.
+
+6
+00:00:20.913 --> 00:00:25.081
+Y si el examen es previsible, se prepara el examen, no la asignatura.
+
+7
+00:00:25.493 --> 00:00:29.989
+Ojo, practicar con exámenes antiguos sí ayuda a aprender. La condición es que el
+
+8
+00:00:30.019 --> 00:00:31.856
+nuevo pida aplicar, no reconocer.
+
+9
+00:00:32.266 --> 00:00:36.284
+La solución no es esconder nada. Es sortear el examen, y anunciarlo.
+
+10
+00:00:40.407 --> 00:00:44.774
+Abro AntiConvocatorIA. ¿Recuerdas el proyecto que guardamos en SyllabusAI? Lo
+
+11
+00:00:44.804 --> 00:00:45.517
+importo aquí.
+
+12
+00:00:45.929 --> 00:00:50.285
+La asignatura, el temario y los resultados de aprendizaje ya están puestos. Ese es
+
+13
+00:00:50.315 --> 00:00:51.943
+el valor de trabajar en cadena.
+
+14
+00:00:52.353 --> 00:00:56.671
+Un detalle. La guía agrupa el temario en cinco bloques, y para esto necesito más
+
+15
+00:00:56.701 --> 00:00:59.063
+finura. Pongo los diez temas, uno por línea.
+
+16
+00:00:59.473 --> 00:01:02.575
+Dos horas, doce preguntas, nota máxima de diez.
+
+17
+00:01:02.986 --> 00:01:07.305
+Y el dato clave: el ciclo de cobertura. En cuántos exámenes seguidos debe haber
+
+18
+00:01:07.335 --> 00:01:09.617
+salido todo el temario. Tres es razonable.
+
+19
+00:01:24.068 --> 00:01:26.420
+Subo mis exámenes anteriores y los analizo.
+
+20
+00:01:26.829 --> 00:01:31.297
+Previsibilidad: qué parte de mis preguntas cae en los tres temas que prepararía un
+
+21
+00:01:31.327 --> 00:01:35.849
+estudiante estratégico. Por encima del sesenta y cinco por ciento, tu examen es, en
+
+22
+00:01:35.879 --> 00:01:37.879
+la práctica, un examen de tres temas.
+
+23
+00:01:38.290 --> 00:01:43.327
+El mío se queda por debajo. No está mal, pero hay otro número que me preocupa más:
+
+24
+00:01:43.357 --> 00:01:47.220
+la exigencia cognitiva. Va de uno, recordar, a cuatro, evaluar.
+
+25
+00:01:47.630 --> 00:01:52.403
+Pregunto demasiada memoria. Y recuerda lo que decía mi guía: interpretar, evaluar,
+
+26
+00:01:52.433 --> 00:01:55.741
+leer críticamente. Aquí se ve si cumples lo que prometes.
+
+27
+00:01:56.151 --> 00:02:00.502
+Siguiente paso: la tabla de especificaciones. Le pido que la proponga desde el
+
+28
+00:02:00.532 --> 00:02:03.310
+temario y los resultados, no desde mis costumbres.
+
+29
+00:02:03.720 --> 00:02:08.351
+Cada fila es un tema. Las columnas dicen cuánto se dedica a recordar, a aplicar, a
+
+30
+00:02:08.381 --> 00:02:12.216
+analizar y a evaluar. Y a la derecha, el peso del tema en el examen.
+
+31
+00:02:12.627 --> 00:02:17.169
+Todo se puede cambiar, y debes hacerlo. Si un tema es nuclear, súbele el peso. Nadie
+
+32
+00:02:17.199 --> 00:02:20.273
+ha dicho que lo importante no pueda salir todos los años.
+
+33
+00:02:20.684 --> 00:02:24.968
+Y ahora, el sorteo. La regla equilibrada da más probabilidad a los temas que llevan
+
+34
+00:02:24.998 --> 00:02:25.852
+tiempo sin salir.
+
+35
+00:02:26.262 --> 00:02:30.511
+Todo depende de una semilla secreta, que es un número al azar. Con la misma tabla y
+
+36
+00:02:30.541 --> 00:02:34.790
+la misma semilla sale siempre el mismo examen. Por eso no se publica hasta después.
+
+37
+00:02:35.200 --> 00:02:35.696
+Sorteo.
+
+38
+00:02:36.296 --> 00:02:40.476
+Este es el acta. La huella pública es un resumen de la semilla: la publicas antes
+
+39
+00:02:40.506 --> 00:02:44.427
+del examen y no revela nada. Después publicas la semilla, y cualquiera puede
+
+40
+00:02:44.457 --> 00:02:47.442
+comprobar que el examen salió de ahí y que no lo amañaste.
+
+41
+00:02:47.854 --> 00:02:53.022
+Más abajo, la aplicación hace de estudiante: intenta predecir el examen sorteado. Si
+
+42
+00:02:53.052 --> 00:02:55.251
+acierta demasiado, vuelve a sortear.
+
+43
+00:02:55.664 --> 00:03:00.051
+Y aquí están los temas que han salido, con sus preguntas, sus niveles y sus puntos.
+
+44
+00:03:00.081 --> 00:03:03.456
+Los que no salen quedan pendientes para la próxima convocatoria.
+
+45
+00:03:03.867 --> 00:03:07.850
+Ahora sí, redacta el examen, en dos modelos equivalentes, A y B.
+
+46
+00:03:09.460 --> 00:03:13.789
+La vista del profesor incluye la solución y el criterio de corrección. Rehaz siempre
+
+47
+00:03:13.819 --> 00:03:15.916
+las cuentas: esta parte la escribe la IA.
+
+48
+00:03:16.328 --> 00:03:18.964
+Y lo que cierra el círculo es la carta a los estudiantes.
+
+49
+00:03:22.002 --> 00:03:26.286
+Les explicas cuánto pesa cada tema, que las preguntas se sortean y que, en tres
+
+50
+00:03:26.316 --> 00:03:30.710
+exámenes, saldrá todo el temario. Estudiar solo lo que suele caer deja de ser una
+
+51
+00:03:30.740 --> 00:03:31.638
+buena estrategia.
+
+52
+00:03:32.049 --> 00:03:35.866
+Descargas el documento para estudiantes antes del examen, y el paquete de
+
+53
+00:03:35.896 --> 00:03:36.973
+verificación después.
+
+54
+00:03:37.384 --> 00:03:41.469
+No se trata de pillar a nadie. Se trata de que estudiar todo el temario vuelva a ser
+
+55
+00:03:41.499 --> 00:03:42.400
+lo más inteligente.

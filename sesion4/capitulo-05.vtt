@@ -1,0 +1,205 @@
+WEBVTT
+
+1
+00:00:03.302 --> 00:00:07.644
+Ya tengo el encargo. Ahora toca convertirlo en una aplicación, y para eso hice
+
+2
+00:00:07.674 --> 00:00:10.559
+ForjaIA: es una aplicación que fabrica aplicaciones.
+
+3
+00:00:10.969 --> 00:00:16.443
+Son seis pasos: material, preguntas, autoría, construcción, pruebas y publicación.
+
+4
+00:00:16.473 --> 00:00:19.800
+Los vamos a recorrer todos, sin saltarnos ninguno.
+
+5
+00:00:20.810 --> 00:00:24.645
+Si quieres verla antes sin gastar nada, en la portada hay dos ejemplos ya
+
+6
+00:00:24.675 --> 00:00:26.287
+terminados. Yo empiezo de cero.
+
+7
+00:00:26.697 --> 00:00:31.196
+Me pregunta de qué parto. Una idea o un cuaderno, la guía docente de una asignatura,
+
+8
+00:00:31.226 --> 00:00:33.838
+o un tutor para mi materia. Yo parto de una idea.
+
+9
+00:00:34.249 --> 00:00:38.520
+Pego el encargo entero. Con sus tres partes: qué recibe, qué devuelve y qué no hace
+
+10
+00:00:38.550 --> 00:00:38.831
+nunca.
+
+11
+00:00:39.241 --> 00:00:43.675
+Podría añadir un cuaderno, unas diapositivas o un PDF. Cuanto más tuyo sea el
+
+12
+00:00:43.705 --> 00:00:45.240
+material, menos se inventa.
+
+13
+00:00:45.651 --> 00:00:47.018
+Pulso «Entender el material».
+
+14
+00:00:47.655 --> 00:00:51.948
+Antes de enviar nada, me enseña exactamente lo que va a salir de mi ordenador, y me
+
+15
+00:00:51.978 --> 00:00:56.167
+obliga a confirmarlo. No es un trámite: aquí verías si se te ha colado un nombre.
+
+16
+00:01:01.750 --> 00:01:03.678
+Lo reviso, lo confirmo y lo envío.
+
+17
+00:01:04.088 --> 00:01:08.153
+Esto es lo que ha entendido. Léelo despacio, porque todo lo demás sale de aquí.
+
+18
+00:01:08.563 --> 00:01:13.023
+Ha recogido lo importante: primero estima el estudiante, calcula el código, y la IA
+
+19
+00:01:13.053 --> 00:01:15.078
+responde con una pregunta y una pista.
+
+20
+00:01:15.489 --> 00:01:19.786
+Ahora el nombre. Propone «PredictivIA». No está mal, pero yo ya tenía el mío.
+
+21
+00:01:21.720 --> 00:01:26.346
+El repositorio se llama igual, en minúsculas y sin acentos, porque será parte de la
+
+22
+00:01:26.376 --> 00:01:28.478
+dirección web. Y tu usuario de GitHub.
+
+23
+00:01:28.888 --> 00:01:32.891
+Con este botón compruebo que no tengo ya otro proyecto con ese nombre. Está libre.
+
+24
+00:01:33.302 --> 00:01:35.492
+Segundo paso. Le pido que me pregunte.
+
+25
+00:01:38.477 --> 00:01:42.549
+Antes de las preguntas viene una lista muy valiosa: «lo que doy por hecho». Aquí es
+
+26
+00:01:42.579 --> 00:01:44.377
+donde se descubren los malentendidos.
+
+27
+00:01:44.788 --> 00:01:49.386
+Mira la tercera línea: dice que cada docente usará su propia clave. No. La clave la
+
+28
+00:01:49.416 --> 00:01:52.788
+pondrá cada estudiante. Lo apunto para corregirlo en el plan.
+
+29
+00:01:53.198 --> 00:01:57.081
+Corregirlo ahora cuesta una frase. Corregirlo con la aplicación hecha cuesta
+
+30
+00:01:57.111 --> 00:01:57.596
+rehacerla.
+
+31
+00:01:58.006 --> 00:02:02.381
+Primera pregunta: ¿de dónde salen los ejercicios? Me ofrece tres respuestas, y
+
+32
+00:02:02.411 --> 00:02:04.075
+también puedo escribir la mía.
+
+33
+00:02:04.486 --> 00:02:09.008
+Escribo: tres casos ya preparados y, además, que cada estudiante pueda meter su
+
+34
+00:02:09.038 --> 00:02:09.758
+propia tabla.
+
+35
+00:02:10.170 --> 00:02:14.760
+Segunda: ¿quiero exportar los resultados? Recomienda un informe. Yo digo que no. Es
+
+36
+00:02:14.790 --> 00:02:18.769
+la primera versión, y cada cosa que añades es algo más que puede fallar.
+
+37
+00:02:19.180 --> 00:02:23.827
+Y la tercera: ¿cuándo responde la IA? Enseguida, después de cada interpretación.
+
+38
+00:02:23.857 --> 00:02:25.055
+Aquí sí le hago caso.
+
+39
+00:02:25.466 --> 00:02:30.484
+Si abajo quieres añadir catalán, euskera o gallego, se marca aquí. Español, inglés y
+
+40
+00:02:30.514 --> 00:02:31.986
+portugués vienen siempre.
+
+41
+00:02:32.397 --> 00:02:36.235
+Tercer paso: quién firma. Y va antes que el código, a propósito.
+
+42
+00:02:36.645 --> 00:02:41.566
+Nombre completo, universidad y ORCID. El ORCID lleva un dígito de control, así que,
+
+43
+00:02:41.596 --> 00:02:43.892
+si te equivocas en un número, te avisa.
+
+44
+00:02:44.303 --> 00:02:49.064
+¿No tienes ORCID? Se saca gratis en orcid.org, en cinco minutos. Es tu número como
+
+45
+00:02:49.094 --> 00:02:50.992
+autor, y te servirá para siempre.
+
+46
+00:02:51.404 --> 00:02:56.016
+Si la haces con compañeros, añádelos aquí y marca qué ha hecho cada uno: la idea,
+
+47
+00:02:56.046 --> 00:03:00.544
+los contenidos, la validación. En una aplicación de asignatura eso evita muchos
+
+48
+00:03:00.574 --> 00:03:01.117
+disgustos.
+
+49
+00:03:01.529 --> 00:03:05.708
+Y si la idea es de otra persona, este es su sitio. Citar a quien tuvo la idea no te
+
+50
+00:03:05.738 --> 00:03:06.266
+quita nada.
+
+51
+00:03:06.677 --> 00:03:09.140
+Autoría completa. Ya podemos construir.

@@ -1,0 +1,189 @@
+WEBVTT
+
+1
+00:00:03.305 --> 00:00:07.421
+Doctoralia te da un estado del arte. Una revisión sistemática es otra cosa: tienes
+
+2
+00:00:07.451 --> 00:00:10.656
+que demostrar que has buscado todo y que has elegido con reglas.
+
+3
+00:00:11.065 --> 00:00:14.846
+El método pide dos personas que lean por separado y una tercera que decida cuando no
+
+4
+00:00:14.876 --> 00:00:15.618
+están de acuerdo.
+
+5
+00:00:16.629 --> 00:00:21.111
+PRISMIA hace lo mismo con tres modelos de tres empresas distintas. Así no comparten
+
+6
+00:00:21.141 --> 00:00:24.753
+las mismas manías. Por eso pide tres claves, y por eso es opcional.
+
+7
+00:00:25.164 --> 00:00:29.567
+Pero trae un ejemplo completo que funciona sin ninguna clave. Lo abro. Los artículos
+
+8
+00:00:29.597 --> 00:00:33.894
+son ficticios y las respuestas de los revisores están simuladas; los pasos son los
+
+9
+00:00:33.924 --> 00:00:34.263
+reales.
+
+10
+00:00:34.674 --> 00:00:39.095
+Todo empieza en la pregunta: qué población, qué intervención, con qué se compara y
+
+11
+00:00:39.125 --> 00:00:40.289
+qué resultado se mide.
+
+12
+00:00:40.700 --> 00:00:45.058
+Y los criterios de inclusión y exclusión, escritos antes de ver los artículos. Si
+
+13
+00:00:45.088 --> 00:00:48.201
+los cambias después, estás eligiendo los que te convienen.
+
+14
+00:00:48.611 --> 00:00:53.220
+Los registros llegan de PubMed, de OpenAlex o de tus propias exportaciones. Aquí,
+
+15
+00:00:53.250 --> 00:00:55.740
+catorce, con un duplicado que ya ha quitado.
+
+16
+00:00:56.151 --> 00:01:00.141
+Y el cribado. Dos revisores leen cada título y cada resumen sin ver lo que ha dicho
+
+17
+00:01:00.171 --> 00:01:00.528
+el otro.
+
+18
+00:01:00.938 --> 00:01:05.142
+Entran siete y salen seis. En uno no estaban de acuerdo, y decidió el árbitro.
+
+19
+00:01:05.552 --> 00:01:09.666
+Este número es el que te pedirá la revista: la kappa, que mide el acuerdo
+
+20
+00:01:09.696 --> 00:01:11.823
+descontando el azar. 0,85 es muy alto.
+
+21
+00:01:12.233 --> 00:01:16.712
+Y esto, la verificación humana, es lo que no debes saltarte. Te da una muestra al
+
+22
+00:01:16.742 --> 00:01:20.663
+azar, tú decides sin ver lo que dijo la IA, y calcula cuánto coincidís.
+
+23
+00:01:21.073 --> 00:01:25.870
+Después, el texto completo. Dos artículos no se han podido conseguir, y también
+
+24
+00:01:25.900 --> 00:01:27.703
+queda anotado. No se esconden.
+
+25
+00:01:28.114 --> 00:01:32.328
+En la extracción, cada dato lleva una cita literal, y el código comprueba que esa
+
+26
+00:01:32.358 --> 00:01:34.372
+frase y esa cifra están en el artículo.
+
+27
+00:01:34.783 --> 00:01:38.036
+Dos avisos sin revisar. Son los que tendrías que abrir y leer tú.
+
+28
+00:01:38.447 --> 00:01:41.996
+El riesgo de sesgo se valora con la herramienta que toca según el diseño del
+
+29
+00:01:42.026 --> 00:01:42.373
+estudio.
+
+30
+00:01:42.783 --> 00:01:47.603
+Y al final, el diagrama PRISMA, con las cuentas hechas: catorce registros, cuatro
+
+31
+00:01:47.633 --> 00:01:48.740
+estudios incluidos.
+
+32
+00:01:49.151 --> 00:01:52.902
+También escribe un borrador del apartado de métodos y la declaración de uso de la
+
+33
+00:01:52.932 --> 00:01:56.263
+IA, y prepara un paquete con todo para que otra persona pueda repetirlo.
+
+34
+00:01:56.674 --> 00:02:00.927
+Una advertencia: que la IA haga el cribado no te convierte en autor de una revisión
+
+35
+00:02:00.957 --> 00:02:05.211
+sistemática. Registra el protocolo, verifica la muestra y di claramente cómo lo has
+
+36
+00:02:05.241 --> 00:02:05.520
+hecho.
+
+37
+00:02:07.039 --> 00:02:11.511
+Todo esto depende de una cosa: la búsqueda. Si es mala, el resto es impecable e
+
+38
+00:02:11.541 --> 00:02:13.791
+inútil. Te enseño cómo se construye una.
+
+39
+00:02:14.202 --> 00:02:19.386
+Primero, separa los conceptos de tu pregunta. En nuestro caso, diabetes, mujeres y
+
+40
+00:02:19.416 --> 00:02:20.085
+predicción.
+
+41
+00:02:20.496 --> 00:02:24.616
+Dentro de cada concepto, une los sinónimos con OR, en inglés. Aquí la IA ayuda
+
+42
+00:02:24.646 --> 00:02:28.393
+mucho: pídele veinte sinónimos y quédate con los que se usan de verdad.
+
+43
+00:02:28.803 --> 00:02:30.279
+Y entre conceptos, AND.
+
+44
+00:02:30.689 --> 00:02:35.260
+Después, la prueba que casi nadie hace: coge tres artículos que sabes que tienen que
+
+45
+00:02:35.290 --> 00:02:38.492
+salir. Si falta alguno, a tu búsqueda le falta una palabra.
+
+46
+00:02:38.908 --> 00:02:43.321
+Copia la ecuación entera, con la fecha y el número de resultados. Te la van a pedir,
+
+47
+00:02:43.351 --> 00:02:45.384
+y dentro de seis meses no te acordarás.

@@ -1,0 +1,181 @@
+WEBVTT
+
+1
+00:00:03.906 --> 00:00:08.125
+Antes de las preguntas, tres aplicaciones opcionales de esta sesión. La primera es
+
+2
+00:00:08.155 --> 00:00:11.130
+para cuando tienes que preparar una asignatura desde cero.
+
+3
+00:00:11.541 --> 00:00:16.183
+Generator parte de tus apuntes. Propone un programa, tema a tema, y después lo
+
+4
+00:00:16.213 --> 00:00:18.937
+desarrolla con ejemplos, tests y bibliografía.
+
+5
+00:00:19.348 --> 00:00:24.204
+Abro la asignatura de ejemplo. Aquí tienes el texto de cada apartado y, debajo, la
+
+6
+00:00:24.234 --> 00:00:25.097
+autoevaluación.
+
+7
+00:00:25.787 --> 00:00:28.751
+Respondo una pregunta. Me dice si he acertado y por qué.
+
+8
+00:00:29.161 --> 00:00:33.637
+Los tests los ha comprobado el código, y la bibliografía existe. Y se exporta a Word
+
+9
+00:00:33.667 --> 00:00:38.090
+o a Moodle, para que lo termines tú. Porque esto es un borrador, no una asignatura.
+
+10
+00:00:39.102 --> 00:00:43.438
+La segunda es ClarIA. Le das un material que ya tienes y te devuelve una explicación
+
+11
+00:00:43.468 --> 00:00:46.556
+más clara, con diagramas, una página web y un vídeo con voz.
+
+12
+00:00:46.968 --> 00:00:50.278
+Lo importante es que solo usa lo que le das. No añade nada de fuera.
+
+13
+00:00:50.688 --> 00:00:55.349
+Si subes un PowerPoint con notas del ponente, las usa como guion. Y para no gastar,
+
+14
+00:00:55.379 --> 00:00:57.384
+prueba primero con una sola sección.
+
+15
+00:00:57.794 --> 00:01:02.013
+Es muy útil si tienes estudiantes que no hablan español como primera lengua: frases
+
+16
+00:01:02.043 --> 00:01:04.982
+cortas, una idea en cada frase y el mismo término siempre.
+
+17
+00:01:05.992 --> 00:01:10.177
+Y la tercera ya la conoces de la primera sesión: TutorIA. Convierte un tema tuyo en
+
+18
+00:01:10.207 --> 00:01:12.716
+una lección donde el tutor pregunta y no resuelve.
+
+19
+00:01:13.126 --> 00:01:17.167
+Si lo que buscas es un tutor para una clase concreta, quizá no necesites fabricar
+
+20
+00:01:17.197 --> 00:01:20.936
+una aplicación. Con esto lo tienes en un rato y lo compartes con un enlace.
+
+21
+00:01:21.946 --> 00:01:26.188
+¿Cuándo merece la pena hacer la tuya? Cuando lo que quieres no existe. Antes de
+
+22
+00:01:26.218 --> 00:01:27.702
+construir, mira el catálogo.
+
+23
+00:01:28.112 --> 00:01:32.325
+Y si algo se parece, ábrelo y aprende de cómo está hecho. Son aplicaciones con
+
+24
+00:01:32.355 --> 00:01:36.078
+licencia abierta: puedes partir de una, cambiarla y citar a su autor.
+
+25
+00:01:37.598 --> 00:01:42.019
+Antes de llevar a clase una aplicación hecha por otro, sea del catálogo o comercial,
+
+26
+00:01:42.049 --> 00:01:43.185
+hazle estas preguntas.
+
+27
+00:01:43.595 --> 00:01:47.769
+¿Quién la firma y qué versión es? Si no hay autor ni fecha, no la podrás citar ni
+
+28
+00:01:47.799 --> 00:01:48.236
+reclamar.
+
+29
+00:01:48.647 --> 00:01:52.851
+¿Dónde van los datos? Si pide registrarse con el correo, pregunta para qué.
+
+30
+00:01:53.262 --> 00:01:56.742
+¿Quién hace las cuentas? Si las hace la IA, compruébalas todas.
+
+31
+00:01:57.152 --> 00:02:01.387
+¿Y qué pasa si alguien le pide la respuesta? Pruébalo tú. Tardas un minuto, y te
+
+32
+00:02:01.417 --> 00:02:03.040
+dice si es un tutor o un atajo.
+
+33
+00:02:03.449 --> 00:02:07.223
+Son las mismas preguntas que otros le harán a la tuya. Por eso merece la pena
+
+34
+00:02:07.253 --> 00:02:08.902
+tenerlas contestadas en el README.
+
+35
+00:02:09.312 --> 00:02:13.161
+Y una comprobación que se suele olvidar. En tu clase hay alguien que ve mal, alguien
+
+36
+00:02:13.191 --> 00:02:16.024
+que no distingue los colores y alguien con un móvil muy viejo.
+
+37
+00:02:16.449 --> 00:02:20.720
+Agranda la letra del navegador al doble. ¿Se sigue leyendo, o se montan unas cosas
+
+38
+00:02:20.750 --> 00:02:21.560
+encima de otras?
+
+39
+00:02:21.976 --> 00:02:26.167
+Suelta el ratón y muévete con el tabulador. ¿Llegas a todos los botones? Hay quien
+
+40
+00:02:26.197 --> 00:02:27.557
+solo puede usar el teclado.
+
+41
+00:02:27.971 --> 00:02:32.398
+Imagínatela en blanco y negro. Si lo correcto es verde y lo incorrecto rojo, y nada
+
+42
+00:02:32.428 --> 00:02:36.587
+más, hay estudiantes que no verán la diferencia. Añade una palabra o un signo.
+
+43
+00:02:37.001 --> 00:02:40.903
+Y léela en voz alta. Si te quedas sin aire, la frase es demasiado larga.
+
+44
+00:02:41.314 --> 00:02:46.017
+Lo que falle, díselo a ForjaIA con esas mismas palabras. Son arreglos pequeños, y no
+
+45
+00:02:46.047 --> 00:02:50.243
+ayudan solo a quien los necesita: la aplicación queda más clara para todos.

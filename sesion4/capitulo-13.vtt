@@ -1,0 +1,181 @@
+WEBVTT
+
+1
+00:00:03.310 --> 00:00:07.583
+Queda un detalle, y es el que casi todo el mundo se salta. El DOI existe, pero tu
+
+2
+00:00:07.613 --> 00:00:11.144
+repositorio todavía no lo sabe. En el README pone «DOI en trámite».
+
+3
+00:00:11.419 --> 00:00:12.681
+Copia el DOI de concepto.
+
+4
+00:00:13.093 --> 00:00:14.030
+Pégalo en ForjaIA.
+
+5
+00:00:14.440 --> 00:00:16.705
+Descarga de nuevo el README y el archivo de cita.
+
+6
+00:00:17.117 --> 00:00:20.856
+Y súbelos. Como se llaman igual, sustituyen a los anteriores.
+
+7
+00:00:25.800 --> 00:00:31.318
+Lo hago. En el último paso, aquí, pego el DOI. Y la cita, justo debajo, se completa
+
+8
+00:00:31.348 --> 00:00:31.652
+sola.
+
+9
+00:00:32.062 --> 00:00:35.454
+Descargo los dos archivos y los subo como antes, arrastrándolos.
+
+10
+00:00:36.664 --> 00:00:39.394
+Y este es el resultado, en el repositorio público.
+
+11
+00:00:39.804 --> 00:00:44.433
+Bajo hasta «Cómo citar». Autor, año, título, versión y DOI. Quien quiera citarte
+
+12
+00:00:44.463 --> 00:00:46.180
+solo tiene que copiar y pegar.
+
+13
+00:00:47.692 --> 00:00:52.043
+Ponla hoy mismo en tres sitios. En tu currículum, en el apartado de software o de
+
+14
+00:00:52.073 --> 00:00:55.990
+recursos docentes. En la ficha de la asignatura. Y en tu perfil de ORCID.
+
+15
+00:00:56.399 --> 00:01:00.389
+En ORCID se añade en un minuto: eliges «añadir por DOI», pegas el número y él
+
+16
+00:01:00.419 --> 00:01:01.277
+rellena lo demás.
+
+17
+00:01:01.690 --> 00:01:06.110
+La semana que viene un estudiante encontrará un fallo. Es lo normal. Corriges, subes
+
+18
+00:01:06.140 --> 00:01:08.970
+el archivo y la web se actualiza sola en unos minutos.
+
+19
+00:01:09.381 --> 00:01:12.303
+Si solo arreglas un fallo, uno punto cero punto uno.
+
+20
+00:01:12.713 --> 00:01:16.889
+Si añades algo, como otro caso u otro idioma, uno punto uno punto cero.
+
+21
+00:01:17.300 --> 00:01:19.972
+Y si cambia de verdad, dos punto cero punto cero.
+
+22
+00:01:20.382 --> 00:01:24.507
+Pero no hace falta una versión para cada coma. Junta los cambios y publica una al
+
+23
+00:01:24.537 --> 00:01:28.764
+final del cuatrimestre. Cada versión tendrá su DOI, y el de concepto seguirá siendo
+
+24
+00:01:28.794 --> 00:01:29.226
+el mismo.
+
+25
+00:01:31.654 --> 00:01:35.779
+Una costumbre que ahorra disgustos: guarda siempre el archivo del proyecto de
+
+26
+00:01:35.809 --> 00:01:40.150
+ForjaIA. Es el original. Sin él, para cambiar algo tendrías que tocar el código a
+
+27
+00:01:40.180 --> 00:01:40.420
+mano.
+
+28
+00:01:41.633 --> 00:01:46.120
+Y si quieres que otros la encuentren, envíala a la galería. En el portal del curso,
+
+29
+00:01:46.150 --> 00:01:49.657
+en los materiales de la sesión 4, tienes el enlace al formulario.
+
+30
+00:01:50.067 --> 00:01:54.602
+Ten a mano la dirección de la web, el DOI y dos frases. Las mismas que escribiste al
+
+31
+00:01:54.632 --> 00:01:55.960
+principio, en el encargo.
+
+32
+00:01:57.171 --> 00:02:01.190
+Y date una vuelta por el catálogo. Están ordenadas por temas, y ver lo que han hecho
+
+33
+00:02:01.220 --> 00:02:03.986
+otros es la mejor manera de que se te ocurra la siguiente.
+
+34
+00:02:04.397 --> 00:02:08.566
+Una idea que solo existía en tu cabeza ahora la puede usar un profesor en Lima o en
+
+35
+00:02:08.596 --> 00:02:10.387
+Coímbra. Y si la usa, puede citarte.
+
+36
+00:02:11.906 --> 00:02:16.064
+Ahora que tienes un DOI, cuídate de una cosa: no prometas más de lo que has hecho.
+
+37
+00:02:16.476 --> 00:02:20.675
+«He desarrollado una IA» no es verdad. La IA es de otra empresa. Tú has diseñado una
+
+38
+00:02:20.705 --> 00:02:21.782
+aplicación que la usa.
+
+39
+00:02:22.194 --> 00:02:27.785
+Mejor, los datos: nombre, versión, qué es, licencia y DOI. Quien quiera verla, que
+
+40
+00:02:27.815 --> 00:02:28.196
+pulse.
+
+41
+00:02:28.608 --> 00:02:32.160
+«Mejora el aprendizaje» tampoco lo puedes decir, si no lo has medido.
+
+42
+00:02:32.573 --> 00:02:37.061
+Di dónde la has usado, con cuántos grupos y en qué práctica. Eso sí es cierto, y ya
+
+43
+00:02:37.091 --> 00:02:37.659
+vale mucho.
+
+44
+00:02:38.070 --> 00:02:42.332
+Y declara que la construiste con ayuda de la IA. Lo hemos pedido a los estudiantes
+
+45
+00:02:42.362 --> 00:02:44.688
+durante cuatro sesiones. Nos toca a nosotros.

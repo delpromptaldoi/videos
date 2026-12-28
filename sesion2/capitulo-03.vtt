@@ -1,0 +1,265 @@
+WEBVTT
+
+1
+00:00:03.303 --> 00:00:07.644
+Segundo eslabón: el examen. Solemos escribirlo desde el temario, no desde los
+
+2
+00:00:07.674 --> 00:00:12.297
+resultados, y acabamos midiendo memoria en asignaturas que dicen evaluar criterio.
+
+3
+00:00:12.707 --> 00:00:16.873
+ExamForge resuelve además un problema muy práctico: puede dar a cada estudiante un
+
+4
+00:00:16.903 --> 00:00:19.686
+examen distinto y corregirlos todos sin lectora óptica.
+
+5
+00:00:22.485 --> 00:00:23.462
+Abro ExamForge.
+
+6
+00:00:28.007 --> 00:00:32.872
+Subo los apuntes de tres temas: descriptiva, probabilidad y pruebas diagnósticas.
+
+7
+00:00:32.902 --> 00:00:37.524
+Valen PDF, Word o PowerPoint, y también lo que descargues de tu aula virtual.
+
+8
+00:00:37.934 --> 00:00:42.410
+Esto es importante: las preguntas saldrán de tus apuntes, no de internet. Así no
+
+9
+00:00:42.440 --> 00:00:44.437
+aparece nada que no hayas explicado.
+
+10
+00:00:44.847 --> 00:00:48.803
+Paso a la configuración. Pongo la asignatura y diez preguntas por examen.
+
+11
+00:00:50.260 --> 00:00:52.800
+Cuatro opciones de respuesta y dificultad mixta.
+
+12
+00:00:53.211 --> 00:00:57.712
+En las instrucciones escribo dos cosas. Que incluya aplicación clínica, y que todas
+
+13
+00:00:57.742 --> 00:01:01.969
+las opciones tengan una longitud parecida. Si no, la correcta suele ser la más
+
+14
+00:01:01.999 --> 00:01:03.661
+larga, y el estudiante lo sabe.
+
+15
+00:01:04.071 --> 00:01:08.222
+Aquí puedes pegar también tus resultados de aprendizaje. Así el examen mide lo que
+
+16
+00:01:08.252 --> 00:01:09.344
+prometiste en la guía.
+
+17
+00:01:09.755 --> 00:01:11.928
+Ahora las hojas: cuarenta estudiantes.
+
+18
+00:01:12.339 --> 00:01:16.828
+Y modelos distintos. Puedes pedir uno por estudiante, y tendrías cuarenta exámenes
+
+19
+00:01:16.858 --> 00:01:20.960
+diferentes. Yo pongo cuatro. Dentro de cada modelo, el orden de preguntas y
+
+20
+00:01:20.990 --> 00:01:23.440
+respuestas también cambia de una hoja a otra.
+
+21
+00:01:23.851 --> 00:01:28.084
+Y marco la revisión de todos los modelos. Tarda un poco más y cuesta algo más, pero
+
+22
+00:01:28.114 --> 00:01:29.727
+no quiero preguntas sin revisar.
+
+23
+00:01:30.137 --> 00:01:33.669
+Aquí ves el coste antes de gastar: llamadas, tokens y minutos.
+
+24
+00:01:34.080 --> 00:01:35.418
+Genero y confirmo el envío.
+
+25
+00:01:37.954 --> 00:01:41.978
+Trabajan cuatro agentes. El analista extrae los conceptos de tus apuntes. El
+
+26
+00:01:42.008 --> 00:01:46.297
+generador redacta cada pregunta y copia la frase del material en la que se apoya.
+
+27
+00:01:46.707 --> 00:01:51.322
+El validador revisa la respuesta correcta de cada pregunta: si no le cuadra o la ve
+
+28
+00:01:51.352 --> 00:01:55.184
+ambigua, la señala. Y el formateador, que es código, monta las hojas.
+
+29
+00:01:59.099 --> 00:02:02.641
+Ya está. Cuarenta preguntas, repartidas en cuatro modelos.
+
+30
+00:02:03.051 --> 00:02:07.295
+Arriba, el resumen: cuántas preguntas tienen su cita comprobada en los apuntes y
+
+31
+00:02:07.325 --> 00:02:11.728
+cómo se reparten las respuestas correctas entre las letras. Si casi todas fueran la
+
+32
+00:02:11.758 --> 00:02:13.758
+be, bastaría con marcar siempre la be.
+
+33
+00:02:14.168 --> 00:02:17.722
+Y aquí, los avisos: preguntas para revisar, con el motivo.
+
+34
+00:02:18.133 --> 00:02:21.811
+Cada pregunta muestra la respuesta correcta y la frase de tu material que la
+
+35
+00:02:21.841 --> 00:02:22.299
+justifica.
+
+36
+00:02:22.710 --> 00:02:26.846
+Las que tienen un aviso salen en amarillo. Míralas una a una: a veces el aviso
+
+37
+00:02:26.876 --> 00:02:31.279
+acierta y a veces no. Puedes cambiar la correcta con un clic, o quitar la pregunta.
+
+38
+00:02:31.691 --> 00:02:36.186
+En mis pruebas, el validador me dio una lección. Una pregunta usaba el coeficiente
+
+39
+00:02:36.216 --> 00:02:40.600
+de variación para comparar presión arterial y temperatura. El validador avisó de
+
+40
+00:02:40.630 --> 00:02:44.627
+que, con grados Celsius, ese cociente no tiene sentido, porque el cero es
+
+41
+00:02:44.657 --> 00:02:47.772
+arbitrario. Y tenía razón: el fallo venía de los apuntes.
+
+42
+00:02:48.183 --> 00:02:52.589
+Y un truco, si tienes poco tiempo: genera modelos de más y descarta los que lleven
+
+43
+00:02:52.619 --> 00:02:52.968
+avisos.
+
+44
+00:02:53.988 --> 00:02:58.221
+¿Son buenas las preguntas de la IA? Hay un estudio con cien preguntas de GPT-4o y
+
+45
+00:02:58.251 --> 00:03:02.483
+cien de expertos, contestadas por los mismos candidatos en un examen de medicina.
+
+46
+00:03:02.895 --> 00:03:05.579
+Defectos de redacción: prácticamente empate.
+
+47
+00:03:05.990 --> 00:03:09.682
+Pero solo el dieciséis por ciento de las preguntas de la IA pedían aplicar o
+
+48
+00:03:09.712 --> 00:03:12.326
+analizar, frente al cuarenta y cuatro de los expertos.
+
+49
+00:03:12.737 --> 00:03:17.418
+Y un once por ciento tenía varias respuestas correctas, o ninguna. En los expertos,
+
+50
+00:03:17.448 --> 00:03:18.439
+un uno por ciento.
+
+51
+00:03:18.851 --> 00:03:21.883
+A cambio, se ahorró el setenta y cinco por ciento del tiempo.
+
+52
+00:03:22.294 --> 00:03:26.654
+Conclusión: invierte ese tiempo ahorrado en revisar dos cosas, el nivel cognitivo y
+
+53
+00:03:26.684 --> 00:03:30.939
+la clave. Sobre todo en las preguntas de cálculo, donde el modelo se equivoca con
+
+54
+00:03:30.969 --> 00:03:31.626
+mucho aplomo.
+
+55
+00:03:33.141 --> 00:03:37.212
+Te enseño qué miro yo cuando reviso. Primera pregunta: «¿Qué es la mediana?». Se
+
+56
+00:03:37.242 --> 00:03:39.928
+responde de memoria y no dice si alguien sabe usarla.
+
+57
+00:03:40.340 --> 00:03:44.980
+Segunda: diez pacientes esperan entre 5 y 12 minutos, y uno, 95. ¿Qué medida
+
+58
+00:03:45.010 --> 00:03:49.772
+describe mejor la espera habitual? El concepto es el mismo, pero ahora hay que
+
+59
+00:03:49.802 --> 00:03:50.263
+decidir.
+
+60
+00:03:50.674 --> 00:03:55.040
+Después miro las opciones. Si la correcta es siempre la más larga, se acierta sin
+
+61
+00:03:55.070 --> 00:03:56.017
+leer el enunciado.
+
+62
+00:03:56.428 --> 00:04:00.778
+Y lo más importante: que cada opción falsa sea un error que hayas visto en clase.
+
+63
+00:04:00.808 --> 00:04:03.860
+Entonces, cuando alguien falla, sabes por qué ha fallado.
+
+64
+00:04:04.271 --> 00:04:08.568
+Eso se lo puedes pedir en las instrucciones: «construye los distractores con estos
+
+65
+00:04:08.598 --> 00:04:13.000
+tres errores frecuentes», y los escribes. Es la información que solo tienes tú, y es
+
+66
+00:04:13.030 --> 00:04:14.477
+la que más mejora un examen.

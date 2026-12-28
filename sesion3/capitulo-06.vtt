@@ -1,0 +1,197 @@
+WEBVTT
+
+1
+00:00:04.425 --> 00:00:08.875
+Hagamos cuentas. Un artículo de investigación tiene Introducción, Métodos,
+
+2
+00:00:08.905 --> 00:00:10.267
+Resultados y Discusión.
+
+3
+00:00:10.677 --> 00:00:13.251
+Para la Introducción tenemos el material de Doctoralia.
+
+4
+00:00:13.663 --> 00:00:15.741
+Los Resultados, los de NarrativIA.
+
+5
+00:00:16.152 --> 00:00:20.424
+Falta lo demás. Eso es lo que hace Manuscriptor: completar el resto a partir de lo
+
+6
+00:00:20.454 --> 00:00:21.158
+que ya tienes.
+
+7
+00:00:28.163 --> 00:00:32.674
+Pongo el título, la pregunta y el tipo de estudio. El manuscrito, en inglés, como lo
+
+8
+00:00:32.704 --> 00:00:35.161
+pide la mayoría de las revistas de este campo.
+
+9
+00:00:35.571 --> 00:00:39.431
+Y en el material subo los dos JSON que hemos guardado: el de Doctoralia y el de
+
+10
+00:00:39.461 --> 00:00:39.973
+NarrativIA.
+
+11
+00:00:40.891 --> 00:00:44.242
+También el archivo de datos, para que pueda contrastar las cifras.
+
+12
+00:00:44.652 --> 00:00:48.817
+En literatura ya están las referencias de Doctoralia. Solo podrá citar lo que haya
+
+13
+00:00:48.847 --> 00:00:52.908
+en esta lista. Puedes quitar las que no te convenzan, o añadir otras por su DOI.
+
+14
+00:00:53.317 --> 00:00:57.556
+Y llego a la redacción. Los Resultados ya tienen su marca: han entrado solos.
+
+15
+00:00:57.968 --> 00:01:02.370
+Mi consejo: no empieces por el botón de redactarlo todo. Empieza por la Discusión,
+
+16
+00:01:02.400 --> 00:01:04.424
+que es donde se nota quién ha pensado.
+
+17
+00:01:04.835 --> 00:01:08.761
+Y elige este modo: guía con preguntas. La IA no escribe. Pregunta.
+
+18
+00:01:18.278 --> 00:01:19.196
+Le pido el esquema.
+
+19
+00:01:19.608 --> 00:01:23.888
+Mira qué lista. Empieza por lo que falta: cuántas participantes entraron en el
+
+20
+00:01:23.918 --> 00:01:27.423
+modelo, cómo se definió la diabetes, cómo se trataron los ceros…
+
+21
+00:01:27.834 --> 00:01:32.494
+No se lo inventa: te lo pide. Y después, punto por punto, qué deberías discutir y
+
+22
+00:01:32.524 --> 00:01:33.536
+con qué preguntas.
+
+23
+00:01:33.947 --> 00:01:37.913
+Contesta a estas preguntas con tus palabras, y tendrás una Discusión que podrás
+
+24
+00:01:37.943 --> 00:01:38.368
+defender.
+
+25
+00:01:38.780 --> 00:01:41.830
+Para que veas la otra opción, pido ahora el borrador completo.
+
+26
+00:01:44.161 --> 00:01:48.870
+Escribe sección a sección: Introducción, Métodos, Conclusiones y, al final, el
+
+27
+00:01:48.900 --> 00:01:53.670
+Resumen, que se construye con todo lo anterior. La Discusión no la toca: esa la
+
+28
+00:01:53.700 --> 00:01:56.829
+hemos dejado en modo guía, para escribirla nosotros.
+
+29
+00:01:57.240 --> 00:02:01.612
+Abro los Métodos. Donde no tiene un dato, escribe «por hacer» entre corchetes, en
+
+30
+00:02:01.642 --> 00:02:02.699
+lugar de rellenarlo.
+
+31
+00:02:03.110 --> 00:02:08.096
+Y debajo, las comprobaciones: cada cita, contra tu lista; cada número, contra tus
+
+32
+00:02:08.126 --> 00:02:09.520
+documentos y tus datos.
+
+33
+00:02:09.930 --> 00:02:13.888
+Que algo esté marcado no significa que esté mal. Significa que tienes que poder
+
+34
+00:02:13.918 --> 00:02:14.897
+decir de dónde sale.
+
+35
+00:02:15.308 --> 00:02:20.119
+El título es lo último. Te propone tres, con sus palabras clave. Elige uno o escribe
+
+36
+00:02:20.149 --> 00:02:20.580
+el tuyo.
+
+37
+00:02:22.763 --> 00:02:26.921
+Y un aviso sobre el resumen. En seis grandes revistas médicas, entre el dieciocho y
+
+38
+00:02:26.951 --> 00:02:31.108
+el sesenta y ocho por ciento de los resúmenes tenían datos que no coincidían con el
+
+39
+00:02:31.138 --> 00:02:32.772
+artículo, o que no estaban en él.
+
+40
+00:02:33.182 --> 00:02:38.686
+Era 1997, sin IA. Ahora es todavía más fácil: regeneras el resumen y te olvidas de
+
+41
+00:02:38.716 --> 00:02:40.441
+volver a mirar las tablas.
+
+42
+00:02:40.851 --> 00:02:45.375
+Por eso la aplicación compara el resumen con los Resultados. Hazlo tú también, cifra
+
+43
+00:02:45.405 --> 00:02:47.814
+a cifra. Es lo que más se lee de tu artículo.
+
+44
+00:02:48.828 --> 00:02:50.369
+Para terminar, exporto.
+
+45
+00:02:50.779 --> 00:02:55.223
+En Word, con las líneas numeradas y a doble espacio, como piden muchas revistas. Y
+
+46
+00:02:55.253 --> 00:02:58.223
+marco la declaración de uso de IA, que se redacta sola.
+
+47
+00:02:58.634 --> 00:03:03.159
+Complétala con las demás aplicaciones que hayas usado. La transparencia te protege.
+
+48
+00:03:03.570 --> 00:03:07.523
+Y guarda el proyecto entero. Es tu rastro: qué entró, qué se escribió y qué
+
+49
+00:03:07.553 --> 00:03:10.549
+cambiaste tú. Hay revistas que ya empiezan a preguntarlo.

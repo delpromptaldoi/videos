@@ -1,0 +1,261 @@
+WEBVTT
+
+1
+00:00:03.305 --> 00:00:07.319
+La guía docente. Redactar competencias y resultados coherentes lleva horas, y el
+
+2
+00:00:07.349 --> 00:00:09.645
+documento que sale rara vez se vuelve a mirar.
+
+3
+00:00:10.056 --> 00:00:14.837
+SyllabusAI redacta la guía a partir de tus datos, y alinea competencias, resultados
+
+4
+00:00:14.867 --> 00:00:15.591
+y evaluación.
+
+5
+00:00:16.003 --> 00:00:20.620
+Y lo más útil: deja los resultados en una lista reutilizable. Es la pieza que usarán
+
+6
+00:00:20.650 --> 00:00:22.169
+las siguientes aplicaciones.
+
+7
+00:00:22.582 --> 00:00:26.681
+Ten presente que una guía docente tiene efectos administrativos. Lo que salga es un
+
+8
+00:00:26.711 --> 00:00:29.368
+borrador para ti, no un documento para subir sin leer.
+
+9
+00:00:32.174 --> 00:00:33.651
+Abro la aplicación y empiezo.
+
+10
+00:00:34.062 --> 00:00:38.301
+Lo primero es el país, porque una guía no se llama igual ni se organiza igual en
+
+11
+00:00:38.331 --> 00:00:42.623
+España, en México, en Colombia o en Brasil. Al elegirlo cambian los créditos, las
+
+12
+00:00:42.653 --> 00:00:43.850
+horas y el vocabulario.
+
+13
+00:00:44.261 --> 00:00:48.426
+Aquí se ve la norma que aplicará en cada caso. Compruébala siempre con el reglamento
+
+14
+00:00:48.456 --> 00:00:49.325
+de tu institución.
+
+15
+00:00:49.740 --> 00:00:54.017
+Podría rellenar el formulario a mano, pero casi nadie empieza de cero: tienes la
+
+16
+00:00:54.047 --> 00:00:56.063
+guía del curso pasado. Pulso importar.
+
+17
+00:00:56.473 --> 00:01:01.204
+Subo un documento de Word con los datos de la asignatura: temario, competencias,
+
+18
+00:01:01.234 --> 00:01:04.655
+resultados, horas y evaluación. Y le pido que lo extraiga.
+
+19
+00:01:05.063 --> 00:01:09.346
+Antes de enviar nada, la aplicación te enseña qué va a salir hacia OpenAI y te pide
+
+20
+00:01:09.376 --> 00:01:13.452
+permiso. Verás este aviso en todas. Léelo: es el momento de comprobar que no se
+
+21
+00:01:13.482 --> 00:01:15.270
+cuela un nombre o un dato personal.
+
+22
+00:01:22.664 --> 00:01:25.486
+Acepto, y en unos segundos el formulario está relleno.
+
+23
+00:01:25.899 --> 00:01:30.820
+Asignatura, titulación, seis créditos. Conviene revisarlo todo, sobre todo el curso
+
+24
+00:01:30.850 --> 00:01:33.923
+académico y las horas, porque de aquí sale lo demás.
+
+25
+00:01:34.335 --> 00:01:38.746
+Más abajo están la norma, los elementos oficiales y el temario. Si tu titulación
+
+26
+00:01:38.776 --> 00:01:43.020
+tiene competencias aprobadas en la memoria, pégalas ahí: esas no se inventan.
+
+27
+00:01:43.433 --> 00:01:48.798
+Genero la guía. No es una sola petición, sino siete: contexto, competencias,
+
+28
+00:01:48.828 --> 00:01:53.199
+resultados, contenidos, evaluación, metodología y compromisos.
+
+29
+00:01:53.611 --> 00:01:57.769
+Cada asistente lee lo que han escrito los anteriores. Por eso la evaluación sabe qué
+
+30
+00:01:57.799 --> 00:02:01.457
+resultados tiene que evaluar. Es la idea de Biggs, convertida en programa.
+
+31
+00:02:05.866 --> 00:02:08.531
+Tarda alrededor de un minuto. Yo recorto la espera.
+
+32
+00:02:08.944 --> 00:02:13.355
+Aquí está la guía completa. No la leas de arriba abajo: ve primero a los resultados
+
+33
+00:02:13.385 --> 00:02:14.158
+de aprendizaje.
+
+34
+00:02:14.570 --> 00:02:18.740
+Comprueba el verbo. «Identificar», «calcular» o «interpretar» se pueden observar.
+
+35
+00:02:18.770 --> 00:02:22.577
+«Conocer» o «comprender», no: ¿cómo pones nota a que alguien conozca algo?
+
+36
+00:02:22.989 --> 00:02:27.666
+Después, la evaluación. Los pesos suman cien y ningún instrumento supera el sesenta
+
+37
+00:02:27.696 --> 00:02:31.522
+por ciento, que era mi límite. Eso lo comprueba el código, no la IA.
+
+38
+00:02:31.934 --> 00:02:35.949
+Y mi parte favorita: la matriz de alineamiento. Cada fila es un resultado. A la
+
+39
+00:02:35.979 --> 00:02:39.585
+derecha se ve en qué bloque se trabaja y con qué instrumento se evalúa.
+
+40
+00:02:39.996 --> 00:02:44.333
+Si una fila se queda sin marca, tienes un resultado que prometes y no evalúas. En
+
+41
+00:02:44.363 --> 00:02:47.515
+una guía hecha a mano, eso pasa desapercibido durante años.
+
+42
+00:02:47.927 --> 00:02:52.514
+Más abajo, la bibliografía. Cada referencia se busca en bases de datos reales,
+
+43
+00:02:52.544 --> 00:02:56.125
+OpenAlex y Crossref. Las que aparecen llevan una marca verde.
+
+44
+00:02:56.537 --> 00:03:00.912
+Otras dicen «Comprobar». Cuidado: no significa que sean falsas. El manual de
+
+45
+00:03:00.942 --> 00:03:05.724
+Bioestadística amigable, por ejemplo, es un libro conocido, pero muchos manuales en
+
+46
+00:03:05.754 --> 00:03:07.521
+español no están en esas bases.
+
+47
+00:03:07.933 --> 00:03:12.380
+Es la regla de este curso. El código te dice dónde mirar, y la decisión es tuya.
+
+48
+00:03:12.792 --> 00:03:16.659
+Al final hay una revisión de calidad, con una puntuación y una lista de avisos.
+
+49
+00:03:17.071 --> 00:03:21.124
+Junto a cada aviso tienes un botón para que la IA corrija solo ese apartado, sin
+
+50
+00:03:21.154 --> 00:03:25.259
+tocar el resto. Pero lee el aviso antes de pulsarlo, porque un revisor automático
+
+51
+00:03:25.289 --> 00:03:26.280
+también se equivoca.
+
+52
+00:03:26.690 --> 00:03:31.068
+Si quieres cambiar algo a mano, puedes editar el texto directamente. Y cada apartado
+
+53
+00:03:31.098 --> 00:03:32.643
+se puede rehacer por separado.
+
+54
+00:03:33.055 --> 00:03:36.747
+Me la llevo en Word, para adaptarla al formato oficial, o en PDF.
+
+55
+00:03:37.157 --> 00:03:41.413
+Y no olvides este botón: guardar el proyecto. Descarga un archivo con todos los
+
+56
+00:03:41.443 --> 00:03:45.861
+datos de la guía, que abrirán otras aplicaciones del curso. Guárdalo en la carpeta
+
+57
+00:03:45.891 --> 00:03:46.783
+de la asignatura.
+
+58
+00:03:47.195 --> 00:03:50.825
+¿Cuánto ha costado? Con GPT-6 Luna, alrededor de un céntimo.
+
+59
+00:03:51.836 --> 00:03:56.415
+Antes de seguir, una herramienta para tu revisión: la taxonomía de Bloom. Seis
+
+60
+00:03:56.445 --> 00:03:59.605
+niveles, de recordar a crear, cada uno con sus verbos.
+
+61
+00:04:00.016 --> 00:04:04.098
+Pasa cada resultado por estas cuatro preguntas: ¿tiene un verbo observable?, ¿un
+
+62
+00:04:04.128 --> 00:04:08.313
+contenido concreto?, ¿un contexto o criterio de logro?, ¿hay varios niveles o todo
+
+63
+00:04:08.343 --> 00:04:08.929
+es recordar?
+
+64
+00:04:09.340 --> 00:04:13.347
+Hazlo ahora con tu guía. Cuesta diez minutos, y de esa lista depende todo lo que
+
+65
+00:04:13.377 --> 00:04:13.650
+viene.

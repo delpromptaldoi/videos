@@ -1,0 +1,149 @@
+WEBVTT
+
+1
+00:00:03.305 --> 00:00:07.973
+Cuarto paso. La tentación es pulsar «construir» ya. Pero ForjaIA no te deja: primero
+
+2
+00:00:08.003 --> 00:00:09.315
+hay que aprobar un plan.
+
+3
+00:00:09.726 --> 00:00:10.806
+Le pido que lo prepare.
+
+4
+00:00:11.522 --> 00:00:15.894
+No es código. Es un diseño docente, y lo puedes juzgar mejor que ningún programador.
+
+5
+00:00:15.924 --> 00:00:20.243
+Para cada pantalla dice qué hace el estudiante, qué respuesta recibe, qué aporta la
+
+6
+00:00:20.273 --> 00:00:21.763
+IA y qué comprueba el código.
+
+7
+00:00:22.174 --> 00:00:26.430
+En la primera, el estudiante elige un caso y escribe su estimación. Los resultados
+
+8
+00:00:26.460 --> 00:00:29.409
+siguen ocultos hasta que la guarda. Es justo lo que pedí.
+
+9
+00:00:29.819 --> 00:00:34.243
+Y aquí pone «Nada»: en esta pantalla, la IA no interviene. Me encanta que lo diga.
+
+10
+00:00:34.655 --> 00:00:39.292
+La segunda es la de los cálculos. Leo despacio: «remuestreo paramétrico para valores
+
+11
+00:00:39.322 --> 00:00:43.904
+predictivos reajustados». Correcto, pero para primero de Enfermería es matar moscas
+
+12
+00:00:43.934 --> 00:00:44.571
+a cañonazos.
+
+13
+00:00:44.983 --> 00:00:49.652
+Este es tu trabajo. La IA sabe estadística. No sabe quién está sentado en tu clase.
+
+14
+00:00:50.063 --> 00:00:54.451
+Más abajo están las dificultades que va a atacar. La primera es exactamente la mía:
+
+15
+00:00:54.481 --> 00:00:57.112
+confundir la sensibilidad con el valor predictivo.
+
+16
+00:00:57.524 --> 00:01:01.826
+Y los contenidos. Fíjate qué buena idea ha tenido: tres casos con la misma tabla y
+
+17
+00:01:01.856 --> 00:01:05.629
+distinta prevalencia. Así se ve que lo único que cambia es la población.
+
+18
+00:01:06.040 --> 00:01:10.284
+Puedo corregir cada casilla a mano, o decirle qué quiero cambiar. Le pido tres
+
+19
+00:01:10.314 --> 00:01:14.502
+cosas: fuera el remuestreo, las siglas en español, y que la clave la ponga el
+
+20
+00:01:14.532 --> 00:01:15.104
+estudiante.
+
+21
+00:01:15.516 --> 00:01:17.201
+Rehace el plan con esos cambios.
+
+22
+00:01:17.611 --> 00:01:22.444
+Lo compruebo. Ya no hay remuestreo, dice que esos valores van sin intervalo, y las
+
+23
+00:01:22.474 --> 00:01:25.054
+siglas están en español. Ahora sí: aprobado.
+
+24
+00:01:27.595 --> 00:01:32.029
+Pulso «construir», y ahora trabaja la IA. Escribe la portada, los cálculos, cada
+
+25
+00:01:32.059 --> 00:01:34.987
+pantalla y las traducciones al inglés y al portugués.
+
+26
+00:01:35.398 --> 00:01:39.429
+Tarda. Te ahorro la espera: deja la pestaña abierta y vete a por un café. Ya hay
+
+27
+00:01:39.459 --> 00:01:41.917
+versión en tres idiomas y ningún error de código.
+
+28
+00:01:42.327 --> 00:01:46.811
+Pero no se queda ahí. ForjaIA abre la app y la prueba, y otra IA, en el papel de
+
+29
+00:01:46.841 --> 00:01:50.647
+profesor exigente, la critica. Después la corrige, hasta tres veces.
+
+30
+00:01:51.058 --> 00:01:55.064
+Este es el historial de verdad. La primera versión sacó un tres. La primera
+
+31
+00:01:55.094 --> 00:01:59.478
+corrección, un cuatro. Y las dos siguientes la empeoraron, así que se queda con la
+
+32
+00:01:59.508 --> 00:01:59.801
+buena.
+
+33
+00:02:00.212 --> 00:02:03.111
+Quédate con el detalle: más vueltas no es siempre mejor.
+
+34
+00:02:03.522 --> 00:02:07.660
+¿Cuánto ha costado? Veinticuatro llamadas a la IA con un modelo pequeño. Unos
+
+35
+00:02:07.690 --> 00:02:09.068
+catorce céntimos en total.
+
+36
+00:02:09.479 --> 00:02:13.870
+Quince pruebas superadas de quince. Un cuatro de cuatro. Cualquiera la publicaría
+
+37
+00:02:13.900 --> 00:02:15.071
+ya. Yo te pido que no.

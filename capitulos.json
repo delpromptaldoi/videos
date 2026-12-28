@@ -1,0 +1,256 @@
+{
+ "sesiones": [
+  {
+   "t": "Fundamentos",
+   "c": [
+    {
+     "t": "El curso y lo que vas a conseguir",
+     "d": 172
+    },
+    {
+     "t": "Qué hay detrás del chat",
+     "d": 300
+    },
+    {
+     "t": "Entrena tu propio modelo",
+     "d": 172
+    },
+    {
+     "t": "Taller de prompts",
+     "d": 281
+    },
+    {
+     "t": "Cuánto cuesta de verdad",
+     "d": 203
+    },
+    {
+     "t": "Lo que la IA ya sabe hacer y lo que no",
+     "d": 314
+    },
+    {
+     "t": "La IA en la universidad",
+     "d": 338
+    },
+    {
+     "t": "Elegir bien y usar bien",
+     "d": 232
+    },
+    {
+     "t": "La explosión de inteligencia",
+     "d": 225
+    },
+    {
+     "t": "Tu clave, tu ficha y las apps",
+     "d": 282
+    },
+    {
+     "t": "Preguntas de clase",
+     "d": 190
+    }
+   ]
+  },
+  {
+   "t": "Del programa a la calificación",
+   "c": [
+    {
+     "t": "Una cadena, no cinco demostraciones",
+     "d": 126
+    },
+    {
+     "t": "SyllabusAI: la guía docente",
+     "d": 255
+    },
+    {
+     "t": "ExamForge: crear el examen",
+     "d": 256
+    },
+    {
+     "t": "ExamForge: imprimir y corregir",
+     "d": 174
+    },
+    {
+     "t": "CorrigIA: exámenes escritos a mano",
+     "d": 193
+    },
+    {
+     "t": "ConvocatorIA: tu examen, visto por el estudiante",
+     "d": 145
+    },
+    {
+     "t": "AntiConvocatorIA: un examen imprevisible y anunciado",
+     "d": 224
+    },
+    {
+     "t": "CriterIA: decir qué uso de la IA permites",
+     "d": 218
+    },
+    {
+     "t": "TFG Evaluator: un segundo lector",
+     "d": 236
+    },
+    {
+     "t": "MentorIA: un tutor que no escribe por ti",
+     "d": 176
+    },
+    {
+     "t": "AulIA y NanoClase: una clase completa",
+     "d": 264
+    },
+    {
+     "t": "OralIA y DesafIA: que lo explique, que lo mejore",
+     "d": 265
+    },
+    {
+     "t": "Qué te llevas y preguntas de clase",
+     "d": 181
+    }
+   ]
+  },
+  {
+   "t": "De la pregunta al envío",
+   "c": [
+    {
+     "t": "El ciclo completo de un artículo",
+     "d": 85
+    },
+    {
+     "t": "Doctoralia: citas que existen",
+     "d": 248
+    },
+    {
+     "t": "CuadernIA: del archivo de datos al análisis",
+     "d": 248
+    },
+    {
+     "t": "Mismos datos, distintas conclusiones",
+     "d": 140
+    },
+    {
+     "t": "NarrativIA: escribir los Resultados sin exagerar",
+     "d": 188
+    },
+    {
+     "t": "Manuscriptor: cerrar el artículo",
+     "d": 192
+    },
+    {
+     "t": "RefinIA: el revisor antes del revisor",
+     "d": 153
+    },
+    {
+     "t": "ArbitrIA: un tribunal de cinco revisores",
+     "d": 141
+    },
+    {
+     "t": "RevistaFit: a qué revista lo mando",
+     "d": 140
+    },
+    {
+     "t": "AdaptIA: otra revista, otras normas",
+     "d": 78
+    },
+    {
+     "t": "ProcedencIA: demostrar qué hiciste tú",
+     "d": 138
+    },
+    {
+     "t": "AutoResearch: mejorar con una nota delante",
+     "d": 137
+    },
+    {
+     "t": "GrantWriter: financiar el siguiente estudio",
+     "d": 115
+    },
+    {
+     "t": "PRISMIA: una revisión sistemática por dentro",
+     "d": 167
+    },
+    {
+     "t": "Publication Radar: que no se te escape nada",
+     "d": 134
+    },
+    {
+     "t": "Responder a los revisores",
+     "d": 148
+    },
+    {
+     "t": "Resumen, título y versión para pacientes",
+     "d": 133
+    },
+    {
+     "t": "Preguntas de clase y qué preparar para la cuarta",
+     "d": 130
+    }
+   ]
+  },
+  {
+   "t": "Forja tu propia aplicación",
+   "c": [
+    {
+     "t": "Hoy publicas tu primera app",
+     "d": 152
+    },
+    {
+     "t": "El encargo en una frase",
+     "d": 195
+    },
+    {
+     "t": "Un tutor, no un chat",
+     "d": 174
+    },
+    {
+     "t": "Si no se te ocurre nada",
+     "d": 154
+    },
+    {
+     "t": "ForjaIA: del encargo a las preguntas",
+     "d": 190
+    },
+    {
+     "t": "ForjaIA: el plan y la construcción",
+     "d": 136
+    },
+    {
+     "t": "PrevalencIA: recorrer y comprobar",
+     "d": 141
+    },
+    {
+     "t": "Tres pruebas para romperla",
+     "d": 161
+    },
+    {
+     "t": "Otra puerta: tu guía docente",
+     "d": 157
+    },
+    {
+     "t": "GitHub: de tu ordenador a la red",
+     "d": 160
+    },
+    {
+     "t": "Pages: la dirección pública",
+     "d": 143
+    },
+    {
+     "t": "Zenodo: el interruptor, la versión y el DOI",
+     "d": 209
+    },
+    {
+     "t": "Cerrar el círculo: que te puedan citar",
+     "d": 166
+    },
+    {
+     "t": "Tres apps para seguir",
+     "d": 172
+    },
+    {
+     "t": "Preguntas de clase",
+     "d": 225
+    },
+    {
+     "t": "Tres frases y una despedida",
+     "d": 171
+    }
+   ]
+  }
+ ]
+}

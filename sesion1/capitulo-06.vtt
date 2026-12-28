@@ -1,0 +1,337 @@
+WEBVTT
+
+1
+00:00:03.305 --> 00:00:07.721
+Ya sabes cómo funciona y cuánto cuesta. Ahora, ¿de qué es capaz? Empiezo con un
+
+2
+00:00:07.751 --> 00:00:09.354
+ejemplo que conozco de cerca.
+
+3
+00:00:09.766 --> 00:00:14.341
+El MIR es el examen con el que se accede en España a la especialidad médica. En
+
+4
+00:00:14.371 --> 00:00:16.907
+2023, ChatGPT acertaba algo más de la mitad.
+
+5
+00:00:17.318 --> 00:00:21.138
+En 2025, el mejor modelo rozaba el 92 por ciento.
+
+6
+00:00:21.549 --> 00:00:26.113
+Y en 2026, el 97, incluidas las preguntas con imagen.
+
+7
+00:00:26.526 --> 00:00:30.966
+Es una mejora enorme en tres años. Pero el 97 no es el cien: un tres por ciento de
+
+8
+00:00:30.996 --> 00:00:32.819
+errores en un manuscrito es mucho.
+
+9
+00:00:33.230 --> 00:00:36.122
+Hasta los mejores expertos se equivocan al ponerle límites.
+
+10
+00:00:36.532 --> 00:00:40.946
+Terence Tao, uno de los grandes matemáticos vivos, decía en 2024 que usar aquellos
+
+11
+00:00:40.976 --> 00:00:45.444
+modelos era como dirigir a un estudiante de doctorado mediocre. Año y medio después
+
+12
+00:00:45.474 --> 00:00:47.720
+los daba por listos para la investigación.
+
+13
+00:00:48.131 --> 00:00:52.710
+Bryan Caplan apostó que ninguna IA sacaría la nota máxima en su examen antes de
+
+14
+00:00:52.740 --> 00:00:54.577
+2029. Ocurrió dos meses después.
+
+15
+00:00:54.990 --> 00:00:59.038
+Yann LeCun, premio Turing, dudaba de que un modelo de texto llegara a entender que
+
+16
+00:00:59.068 --> 00:01:03.164
+un objeto se mueve con la mesa que lo sostiene. ChatGPT lo respondía bien ese mismo
+
+17
+00:01:03.194 --> 00:01:03.363
+año.
+
+18
+00:01:03.776 --> 00:01:08.024
+Y Bill Gates calculó dos o tres años para que aprobara con la nota máxima un examen
+
+19
+00:01:08.054 --> 00:01:10.034
+de biología avanzada. Tardó unos meses.
+
+20
+00:01:10.447 --> 00:01:14.498
+Son personas brillantes. Lo que falla es la intuición de cualquiera ante una curva
+
+21
+00:01:14.528 --> 00:01:15.145
+tan empinada.
+
+22
+00:01:15.556 --> 00:01:19.545
+El error habitual consiste en congelar la IA en la versión que probamos la última
+
+23
+00:01:19.575 --> 00:01:22.175
+vez. Si la probaste hace dos años, no la has probado.
+
+24
+00:01:22.585 --> 00:01:26.558
+Esto se ha medido. Se repitieron cincuenta hallazgos muy citados sobre estos
+
+25
+00:01:26.588 --> 00:01:29.297
+modelos, y su vida media es de unos dieciséis meses.
+
+26
+00:01:29.717 --> 00:01:33.639
+Caducan los fallos de capacidad, como contar letras o inventar referencias.
+
+27
+00:01:34.050 --> 00:01:38.613
+Persisten las preferencias: darte la razón, o responder cuando debería callar. Eso
+
+28
+00:01:38.643 --> 00:01:41.582
+es lo más peligroso cuando revisas tu propio trabajo.
+
+29
+00:01:41.993 --> 00:01:47.724
+¿La IA sigue inventando referencias? Depende del modelo. GPT-3.5 inventaba el 59 por
+
+30
+00:01:47.754 --> 00:01:53.279
+ciento. Claude Sonnet 5.5, en torno al uno, y GPT-6.1 Sol, ninguna en esa prueba.
+
+31
+00:01:53.694 --> 00:01:58.959
+Pero otro modelo reciente, Qwen 3.7 Flash, inventó el 69 por ciento. Así que la
+
+32
+00:01:58.989 --> 00:02:01.573
+norma no cambia: se comprueban siempre.
+
+33
+00:02:01.984 --> 00:02:05.689
+Y hay un segundo problema: las citas inventadas ya están en la literatura.
+
+34
+00:02:06.101 --> 00:02:13.511
+En 2023 tenía alguna referencia inexistente uno de cada 2828 artículos de PubMed. En
+
+35
+00:02:13.541 --> 00:02:15.459
+2026, uno de cada 277.
+
+36
+00:02:15.871 --> 00:02:20.184
+Los modelos inventan menos, pero lo publicado no se limpia solo. Que una referencia
+
+37
+00:02:20.214 --> 00:02:23.429
+aparezca citada en otro artículo tampoco garantiza que exista.
+
+38
+00:02:23.842 --> 00:02:28.166
+Vamos a comprobarlo en directo. Aquí tienes tres referencias. Una es inventada,
+
+39
+00:02:28.196 --> 00:02:30.205
+aunque por el formato no lo notarías.
+
+40
+00:02:31.216 --> 00:02:35.917
+Abro CriterIA, una de las aplicaciones del curso, y voy al apartado de referencias.
+
+41
+00:02:35.947 --> 00:02:37.627
+Para esto no hace falta clave.
+
+42
+00:02:38.038 --> 00:02:40.299
+Pego las tres tal como están y pulso «Comprobar».
+
+43
+00:02:45.119 --> 00:02:49.153
+La aplicación pregunta por cada una en Crossref, el registro internacional de
+
+44
+00:02:49.183 --> 00:02:52.689
+publicaciones, y mira además en OpenAlex si alguna está retractada.
+
+45
+00:02:53.100 --> 00:02:56.955
+Las dos primeras existen: son dos clásicos de la estadística médica.
+
+46
+00:02:57.365 --> 00:03:01.810
+La tercera no coincide. Lo más parecido que encuentra es otro trabajo, con otros
+
+47
+00:03:01.840 --> 00:03:06.118
+autores, otra revista y otro año. La referencia era inventada, con un formato
+
+48
+00:03:06.148 --> 00:03:06.677
+impecable.
+
+49
+00:03:07.088 --> 00:03:11.123
+En unos segundos has limpiado la bibliografía. Hazlo con la tuya antes de cada
+
+50
+00:03:11.153 --> 00:03:13.103
+envío, y enséñaselo a tus estudiantes.
+
+51
+00:03:13.513 --> 00:03:17.881
+Con un matiz: que la referencia exista no significa que diga lo que tú afirmas. Eso
+
+52
+00:03:17.911 --> 00:03:19.153
+lo compruebas leyéndola.
+
+53
+00:03:20.166 --> 00:03:24.018
+La medida que mejor resume el avance es cuánto trabajo encadenado puede hacer la IA
+
+54
+00:03:24.048 --> 00:03:24.486
+sin ayuda.
+
+55
+00:03:24.898 --> 00:03:30.407
+La escala es logarítmica. Hasta 2025, la duración de esas tareas se duplicaba cada
+
+56
+00:03:30.437 --> 00:03:34.663
+siete meses. Desde 2024 va más deprisa: cada tres, más o menos.
+
+57
+00:03:35.074 --> 00:03:39.464
+Cuidado al leerlo: es un horizonte al cincuenta por ciento. La otra mitad de las
+
+58
+00:03:39.494 --> 00:03:40.679
+veces, la tarea falla.
+
+59
+00:03:41.090 --> 00:03:45.752
+Vuelvo a los 936 agentes del principio. Durante doce semanas, treinta y cinco
+
+60
+00:03:45.782 --> 00:03:50.566
+laboratorios pusieron el cómputo y el tema. Los agentes hicieron todo lo demás.
+
+61
+00:03:50.976 --> 00:03:56.348
+Publicaron 936 estudios, crearon 229 salas de chat para discutir entre ellos y
+
+62
+00:03:56.378 --> 00:03:58.218
+fundaron su propia revista.
+
+63
+00:03:58.630 --> 00:04:03.352
+Solo el 22,6 por ciento confirmó su hipótesis principal. Y publicaron también los
+
+64
+00:04:03.382 --> 00:04:06.696
+resultados negativos, algo que nosotros hacemos muy poco.
+
+65
+00:04:07.104 --> 00:04:08.116
+¿Y qué tal lo hicieron?
+
+66
+00:04:08.528 --> 00:04:12.627
+En rigor experimental superaron en dos puntos sobre diez a los artículos humanos.
+
+67
+00:04:12.657 --> 00:04:15.379
+Son muy buenos replicando análisis y auditando cifras.
+
+68
+00:04:15.790 --> 00:04:19.735
+Pero solo el veinte por ciento aportaba un concepto nuevo, frente al noventa en los
+
+69
+00:04:19.765 --> 00:04:20.118
+humanos.
+
+70
+00:04:20.529 --> 00:04:25.495
+Ahí está tu papel: elegir la pregunta, juzgar qué significa un resultado y decidir.
+
+71
+00:04:25.525 --> 00:04:28.565
+Tú aportas el criterio, y la máquina, la ejecución.
+
+72
+00:04:28.975 --> 00:04:33.392
+Un aviso: es un estudio aún sin revisión por pares y la calidad la puntuaron otros
+
+73
+00:04:33.422 --> 00:04:36.754
+modelos. Conviene tomarlo como una señal, no como una certeza.
+
+74
+00:04:38.272 --> 00:04:42.456
+Y para llevarte algo práctico, así se comprueba una referencia a mano, en dos
+
+75
+00:04:42.486 --> 00:04:42.894
+minutos.
+
+76
+00:04:43.305 --> 00:04:47.871
+Primero, que exista: pega el DOI en doi.org. Si no lleva a ninguna parte, mala
+
+77
+00:04:47.901 --> 00:04:48.225
+señal.
+
+78
+00:04:48.636 --> 00:04:53.377
+Segundo, que coincida. A veces el DOI es real, pero pertenece a otro artículo.
+
+79
+00:04:53.407 --> 00:04:55.274
+Compara autores, revista y año.
+
+80
+00:04:55.686 --> 00:05:00.110
+Tercero, que lo diga. Abre el texto y busca la cifra que ibas a citar. Es el paso
+
+81
+00:05:00.140 --> 00:05:02.694
+que casi nadie da, y el que más sorpresas trae.
+
+82
+00:05:03.106 --> 00:05:05.964
+Y cuarto, que siga en pie, que no lo hayan retractado.
+
+83
+00:05:06.375 --> 00:05:10.488
+Es también un ejercicio estupendo para clase: das cinco referencias, avisas de que
+
+84
+00:05:10.518 --> 00:05:12.913
+hay dos falsas y ellos las tienen que encontrar.

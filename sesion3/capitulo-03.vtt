@@ -1,0 +1,249 @@
+WEBVTT
+
+1
+00:00:03.332 --> 00:00:07.269
+Ahora, los datos. Soy estadístico, así que esta es mi favorita.
+
+2
+00:00:07.680 --> 00:00:11.860
+El problema del análisis hecho a golpe de clic es que no deja rastro. Seis meses
+
+3
+00:00:11.890 --> 00:00:14.229
+después, nadie sabe qué se filtró ni por qué.
+
+4
+00:00:14.641 --> 00:00:19.243
+CuadernIA escribe un cuaderno en Python: un documento que mezcla explicación, código
+
+5
+00:00:19.273 --> 00:00:23.764
+y resultados. Y lo ejecuta en tu navegador. No instalas nada, y tus datos no salen
+
+6
+00:00:23.794 --> 00:00:24.646
+de tu ordenador.
+
+7
+00:00:29.348 --> 00:00:33.051
+La abro y subo mi archivo, en CSV. También admite Excel.
+
+8
+00:00:33.461 --> 00:00:38.467
+Setecientas sesenta y ocho filas, una por mujer, y nueve variables: embarazos,
+
+9
+00:00:38.497 --> 00:00:43.825
+glucosa, presión, insulina, índice de masa corporal, edad y si tiene o no diabetes.
+
+10
+00:00:44.234 --> 00:00:49.054
+Antes de seguir, mira siempre este perfil. Comprueba que cada variable se ha leído
+
+11
+00:00:49.084 --> 00:00:50.947
+bien: medias, mínimos y máximos.
+
+12
+00:00:51.355 --> 00:00:55.910
+Fíjate en la glucosa: mínimo, cero. Nadie está vivo con la glucosa a cero. Ese cero
+
+13
+00:00:55.940 --> 00:01:00.218
+quiere decir «no se midió». Lo mismo ocurre con la presión o el índice de masa
+
+14
+00:01:00.248 --> 00:01:00.715
+corporal.
+
+15
+00:01:01.123 --> 00:01:05.432
+Si no lo dices, el análisis tratará esos ceros como si fueran reales y todas las
+
+16
+00:01:05.462 --> 00:01:08.469
+medias saldrán mal. Ninguna IA conoce tus datos como tú.
+
+17
+00:01:08.879 --> 00:01:11.384
+Paso siguiente: el estudio. El título…
+
+18
+00:01:13.460 --> 00:01:17.474
+… y el objetivo, como se lo explicarías a un becario: qué variables se asocian con
+
+19
+00:01:17.504 --> 00:01:20.335
+la diabetes a los cinco años y cuánto ayudan a predecirla.
+
+20
+00:01:20.746 --> 00:01:23.591
+El papel de cada variable. La respuesta es «diabetes».
+
+21
+00:01:24.003 --> 00:01:25.432
+Y las demás son predictoras.
+
+22
+00:01:26.419 --> 00:01:30.815
+Y lo más importante, las notas para el analista. Aquí escribo lo que solo sé yo: que
+
+23
+00:01:30.845 --> 00:01:34.292
+esos ceros son datos perdidos, qué modelo quiero y qué dejo fuera.
+
+24
+00:01:34.703 --> 00:01:39.138
+Pido una regresión logística, porque la respuesta es sí o no, y odds ratios con sus
+
+25
+00:01:39.168 --> 00:01:42.688
+intervalos. Cuanto más concreto seas aquí, mejor será el cuaderno.
+
+26
+00:01:43.098 --> 00:01:47.956
+Pido el plan. Mira lo que se envía a OpenAI: la descripción de las variables, no las
+
+27
+00:01:47.986 --> 00:01:49.295
+filas de tus pacientes.
+
+28
+00:01:57.693 --> 00:02:00.027
+Un agente propone el análisis y otro lo revisa.
+
+29
+00:02:00.438 --> 00:02:03.922
+Y aquí hay algo que me encantó la primera vez que lo vi. Lee la estrategia.
+
+30
+00:02:04.332 --> 00:02:08.561
+Dice que los datos no incluyen seguimiento ni fechas. Por tanto, permiten estudiar
+
+31
+00:02:08.591 --> 00:02:12.819
+asociación con la diabetes registrada, pero no afirmar quién la desarrollará a los
+
+32
+00:02:12.849 --> 00:02:13.390
+cinco años.
+
+33
+00:02:13.800 --> 00:02:17.900
+Tiene razón. La documentación del estudio habla de cinco años, pero en el archivo no
+
+34
+00:02:17.930 --> 00:02:21.931
+hay ninguna fecha que lo demuestre. Es la objeción que te haría un buen revisor, y
+
+35
+00:02:21.961 --> 00:02:23.258
+la tienes antes de empezar.
+
+36
+00:02:23.668 --> 00:02:28.434
+Debajo están las secciones. Puedes cambiar el texto, borrarlas, moverlas o añadir
+
+37
+00:02:28.464 --> 00:02:30.624
+otras. Este es el momento de hacerlo.
+
+38
+00:02:31.035 --> 00:02:32.081
+Le digo que lo escriba.
+
+39
+00:02:36.333 --> 00:02:41.024
+En cada sección, un agente programa y el código se ejecuta aquí mismo, con mis
+
+40
+00:02:41.054 --> 00:02:45.745
+datos. Si falla, lo depura. Después, varios revisores miran la estadística, la
+
+41
+00:02:45.775 --> 00:02:47.016
+medicina y el código.
+
+42
+00:02:47.427 --> 00:02:49.303
+Tarda unos minutos. Lo salto.
+
+43
+00:02:55.073 --> 00:02:59.338
+Terminado. Abro una sección para que veas lo que hay dentro: el código, la salida y
+
+44
+00:02:59.368 --> 00:03:00.839
+lo que ha dicho cada revisor.
+
+45
+00:03:01.251 --> 00:03:02.715
+Este es el cuaderno completo.
+
+46
+00:03:04.363 --> 00:03:08.873
+A la derecha, la verificación, con una puntuación que no es para presumir. Es muy
+
+47
+00:03:08.903 --> 00:03:11.900
+estricta: casi todas las secciones llevan algún aviso.
+
+48
+00:03:12.311 --> 00:03:16.402
+Eso es bueno. Prefiero una herramienta que se queja a una que siempre dice que todo
+
+49
+00:03:16.432 --> 00:03:18.338
+está perfecto. Lee cada aviso y decide.
+
+50
+00:03:18.747 --> 00:03:19.794
+Bajo hasta el modelo.
+
+51
+00:03:20.203 --> 00:03:26.143
+Por cada diez miligramos más de glucosa, la odds de diabetes se multiplica por 1,42.
+
+52
+00:03:26.173 --> 00:03:29.697
+El intervalo va de 1,32 a 1,53. No incluye el uno.
+
+53
+00:03:30.107 --> 00:03:34.137
+También se asocian el índice de masa corporal, los antecedentes familiares y el
+
+54
+00:03:34.167 --> 00:03:35.165
+número de embarazos.
+
+55
+00:03:35.577 --> 00:03:39.932
+Y otra cifra que tienes que buscar siempre: cuántas personas entraron. El modelo se
+
+56
+00:03:39.962 --> 00:03:44.317
+calcula con setecientas veinticuatro, no con las setecientas sesenta y ocho, porque
+
+57
+00:03:44.347 --> 00:03:48.384
+a cuarenta y cuatro les faltaba algún dato. Eso debe aparecer en el artículo.
+
+58
+00:03:48.795 --> 00:03:53.985
+Un último detalle: la capacidad de discriminar, el AUC, es de 0,84, pero medida con
+
+59
+00:03:54.015 --> 00:03:59.142
+los mismos datos con los que se ajustó el modelo. Con pacientes nuevos sería, casi
+
+60
+00:03:59.172 --> 00:04:00.777
+con seguridad, algo menor.
+
+61
+00:04:01.187 --> 00:04:05.778
+Descargo el cuaderno. Se abre también en Google Colab, y cualquiera puede repetir el
+
+62
+00:04:05.808 --> 00:04:07.099
+análisis, celda a celda.

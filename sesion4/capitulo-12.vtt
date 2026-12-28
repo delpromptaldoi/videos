@@ -1,0 +1,217 @@
+WEBVTT
+
+1
+00:00:03.302 --> 00:00:07.716
+Ya tienes una web. ¿Para qué hace falta algo más? Porque una web puede desaparecer.
+
+2
+00:00:07.746 --> 00:00:10.768
+Basta con que borres el repositorio o cambies de usuario.
+
+3
+00:00:11.178 --> 00:00:15.498
+El DOI apunta a una copia guardada, con su fecha y sus autores, aunque tú borres lo
+
+4
+00:00:15.528 --> 00:00:15.812
+demás.
+
+5
+00:00:16.222 --> 00:00:19.254
+Y se puede poner en una bibliografía, igual que un artículo.
+
+6
+00:00:19.664 --> 00:00:24.061
+La contrapartida es que es para siempre. Podrás publicar versiones nuevas, pero esta
+
+7
+00:00:24.091 --> 00:00:27.908
+no se retira así como así. Por eso primero probamos y después publicamos.
+
+8
+00:00:28.319 --> 00:00:32.252
+Si quieres practicar sin consecuencias, Zenodo tiene un sitio de pruebas,
+
+9
+00:00:32.282 --> 00:00:35.130
+«sandbox.zenodo.org», donde los DOI no son de verdad.
+
+10
+00:00:37.377 --> 00:00:41.537
+Entro en Zenodo con mi cuenta de GitHub. En el menú de mi cuenta hay un apartado que
+
+11
+00:00:41.567 --> 00:00:44.031
+se llama GitHub, con la lista de mis repositorios.
+
+12
+00:00:44.441 --> 00:00:48.860
+Y el repositorio nuevo no está. No te asustes. Mira aquí: actualizado hace seis
+
+13
+00:00:48.890 --> 00:00:53.534
+días. Zenodo no se entera solo. Pulsa «Sync now», espera unos segundos y recarga la
+
+14
+00:00:53.564 --> 00:00:53.928
+página.
+
+15
+00:00:54.338 --> 00:00:57.707
+Ahora sí. Aquí está «prevalencia», con el interruptor apagado.
+
+16
+00:00:58.117 --> 00:01:02.112
+Lo enciendo. A partir de este momento, Zenodo vigila este repositorio.
+
+17
+00:01:03.626 --> 00:01:07.995
+Y ahora, lo más importante de todo el capítulo. El orden. Primero el interruptor y
+
+18
+00:01:08.025 --> 00:01:09.015
+después la versión.
+
+19
+00:01:09.425 --> 00:01:13.760
+Si lo haces al revés, no hay DOI, porque Zenodo solo archiva las versiones que se
+
+20
+00:01:13.790 --> 00:01:18.286
+publican con el interruptor ya encendido. ¿Te ha pasado? Tiene arreglo: enciéndelo y
+
+21
+00:01:18.316 --> 00:01:19.255
+crea otra versión.
+
+22
+00:01:21.484 --> 00:01:25.948
+Vuelvo a GitHub. A la derecha del repositorio hay un apartado, «Releases», y dentro,
+
+23
+00:01:25.978 --> 00:01:30.067
+«Create a new release». Una «release» es una foto fija de la aplicación en un
+
+24
+00:01:30.097 --> 00:01:30.763
+momento dado.
+
+25
+00:01:31.175 --> 00:01:36.149
+La etiqueta: «v1.0.0». Escríbela tal cual, con la uve y dos puntos. Tiene que
+
+26
+00:01:36.179 --> 00:01:39.268
+coincidir con la versión que pusiste en ForjaIA.
+
+27
+00:01:39.678 --> 00:01:41.642
+El título: el nombre y la versión.
+
+28
+00:01:42.052 --> 00:01:44.875
+En las notas, dos frases: qué hace y para quién.
+
+29
+00:01:45.285 --> 00:01:49.819
+Compruebo que no está marcada como prueba. Y, antes de pulsar, respiro. Repaso el
+
+30
+00:01:49.849 --> 00:01:53.537
+nombre, los autores y el ORCID, porque lo siguiente es permanente.
+
+31
+00:01:53.948 --> 00:01:54.665
+«Publish release».
+
+32
+00:01:55.075 --> 00:01:59.414
+Publicada. En cuanto GitHub avisa, Zenodo se lleva una copia y le pone su número.
+
+33
+00:02:00.623 --> 00:02:05.075
+Y esta es la ficha en Zenodo. Título, fecha, versión, autor con su ORCID y la
+
+34
+00:02:05.105 --> 00:02:07.985
+universidad. Todo ha salido del archivo del punto.
+
+35
+00:02:08.396 --> 00:02:11.138
+A la derecha, el DOI. Esto ya no lo borra nadie.
+
+36
+00:02:11.548 --> 00:02:16.171
+Más abajo están las versiones. Y aquí hay un detalle que casi nadie conoce: hay dos
+
+37
+00:02:16.201 --> 00:02:16.844
+DOI, no uno.
+
+38
+00:02:17.255 --> 00:02:21.961
+El primero es el de esta versión concreta. El segundo, este, «cite all versions», es
+
+39
+00:02:21.991 --> 00:02:26.359
+el de la obra completa, y siempre lleva a la última. Se llama DOI de concepto.
+
+40
+00:02:27.875 --> 00:02:32.167
+¿Cuál usas? Para tu currículum, tu firma y tu README, el de concepto. Para un
+
+41
+00:02:32.197 --> 00:02:36.882
+artículo donde tienes que decir con qué versión exacta trabajaste, el de la versión.
+
+42
+00:02:37.291 --> 00:02:41.718
+¿Y si no aparece? A veces Zenodo tarda, sobre todo si hay mucha gente. Y, recién
+
+43
+00:02:41.748 --> 00:02:46.397
+creado, el enlace del DOI puede dar error durante unas horas, hasta que se registra.
+
+44
+00:02:46.427 --> 00:02:50.631
+Me pasó con este. Dale un día antes de tocar nada. Y no crees tres versiones
+
+45
+00:02:50.661 --> 00:02:52.803
+seguidas, porque acabarás con tres DOI.
+
+46
+00:02:53.214 --> 00:02:56.897
+Antes de seguir, los tres tropiezos más habituales y cómo se arreglan.
+
+47
+00:02:57.310 --> 00:03:01.250
+He publicado y no hay DOI. Casi siempre es el interruptor, que estaba apagado.
+
+48
+00:03:01.280 --> 00:03:03.999
+Enciéndelo y crea la versión uno punto cero punto uno.
+
+49
+00:03:04.409 --> 00:03:08.926
+Mi nombre está mal escrito, o falta una coautora. Entra en la ficha de Zenodo, pulsa
+
+50
+00:03:08.956 --> 00:03:13.257
+editar y corrígelo. Los datos se pueden cambiar, y el DOI sigue siendo el mismo.
+
+51
+00:03:13.667 --> 00:03:17.769
+He subido un archivo equivocado. Los archivos de una versión publicada ya no se
+
+52
+00:03:17.799 --> 00:03:22.005
+cambian. Corrige en GitHub y publica otra. El DOI de concepto llevará a la buena.
+
+53
+00:03:22.414 --> 00:03:26.918
+Y corrige también el archivo «.zenodo.json». Si no, la próxima versión repetirá el
+
+54
+00:03:26.948 --> 00:03:27.582
+mismo error.

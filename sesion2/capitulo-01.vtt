@@ -1,0 +1,133 @@
+WEBVTT
+
+1
+00:00:03.301 --> 00:00:07.781
+Bienvenida, bienvenido a la segunda sesión: la docencia. Vamos a recorrer una
+
+2
+00:00:07.811 --> 00:00:12.173
+asignatura entera, del programa a la calificación, con la IA como ayudante.
+
+3
+00:00:12.585 --> 00:00:16.482
+Son cinco aplicaciones encadenadas: la salida de cada una es la entrada de la
+
+4
+00:00:16.512 --> 00:00:16.992
+siguiente.
+
+5
+00:00:17.402 --> 00:00:21.358
+SyllabusAI redacta la guía docente, con sus resultados de aprendizaje.
+
+6
+00:00:21.768 --> 00:00:25.357
+ExamForge crea un examen a partir de tus apuntes, y lo corrige.
+
+7
+00:00:25.767 --> 00:00:30.088
+AntiConvocatorIA mide si tu examen es predecible, y te ayuda a que deje de serlo.
+
+8
+00:00:30.498 --> 00:00:34.187
+CriterIA fija qué uso de la IA permites a tus estudiantes y cómo lo declaran.
+
+9
+00:00:34.597 --> 00:00:38.953
+Y TFG Evaluator lee un trabajo de fin de grado con tu rúbrica y te propone una nota,
+
+10
+00:00:38.983 --> 00:00:39.788
+con sus razones.
+
+11
+00:00:40.198 --> 00:00:44.627
+Además, te enseñaré cuatro opcionales: CorrigIA, para exámenes manuscritos;
+
+12
+00:00:44.657 --> 00:00:49.502
+ConvocatorIA, que es tu examen visto por el estudiante; MentorIA, un tutor para el
+
+13
+00:00:49.532 --> 00:00:53.366
+trabajo de fin de grado; y AulIA, que prepara una clase completa.
+
+14
+00:00:53.777 --> 00:00:59.055
+Hay una idea que une todo, y tiene nombre: alineamiento constructivo. La formuló
+
+15
+00:00:59.085 --> 00:01:00.316
+John Biggs en 1996.
+
+16
+00:01:00.726 --> 00:01:05.196
+Primero, los resultados de aprendizaje: qué sabrá hacer el estudiante, dicho con un
+
+17
+00:01:05.226 --> 00:01:06.714
+verbo que se pueda observar.
+
+18
+00:01:07.125 --> 00:01:10.360
+Segundo, las actividades: lo que hace para conseguirlo.
+
+19
+00:01:10.770 --> 00:01:14.150
+Y tercero, la evaluación: la prueba de que lo ha conseguido.
+
+20
+00:01:14.560 --> 00:01:18.851
+El estudiante aprende lo que la evaluación le pide. Así que, si tu guía promete
+
+21
+00:01:18.881 --> 00:01:22.514
+criterio y tu examen pregunta definiciones, estudiará definiciones.
+
+22
+00:01:22.924 --> 00:01:27.431
+¿Puede ayudar la IA? Sí. En un curso de posgrado, ChatGPT propuso los resultados,
+
+23
+00:01:27.461 --> 00:01:32.080
+las evaluaciones y la correspondencia entre ambos. Ahorró tiempo de diseño, pero el
+
+24
+00:01:32.110 --> 00:01:34.264
+profesorado tuvo que revisar y adaptar.
+
+25
+00:01:36.155 --> 00:01:40.605
+Yo usaré una asignatura de ejemplo: Bioestadística, en el Grado en Enfermería, en
+
+26
+00:01:40.635 --> 00:01:45.140
+una universidad que no existe. Los datos son ficticios y tienes los archivos en el
+
+27
+00:01:45.170 --> 00:01:45.527
+portal.
+
+28
+00:01:45.937 --> 00:01:50.460
+Te propongo lo siguiente: mira primero la demostración, para el vídeo y repítela con
+
+29
+00:01:50.490 --> 00:01:52.411
+tu asignatura. Aprenderás mucho más.
+
+30
+00:01:52.821 --> 00:01:57.078
+Y dos condiciones. Tu clave ya puesta, como vimos en la primera sesión: si la
+
+31
+00:01:57.108 --> 00:02:01.308
+pegaste en una aplicación, las demás la encuentran solas. Y nada de datos de
+
+32
+00:02:01.338 --> 00:02:02.366
+estudiantes reales.
+
+33
+00:02:02.776 --> 00:02:04.333
+Empezamos por la guía docente.

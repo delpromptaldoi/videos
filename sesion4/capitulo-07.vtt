@@ -1,0 +1,153 @@
+WEBVTT
+
+1
+00:00:03.308 --> 00:00:07.607
+Quince de quince. Ahora me toca a mí. La descargo, la abro con doble clic y la uso
+
+2
+00:00:07.637 --> 00:00:09.086
+como lo haría un estudiante.
+
+3
+00:00:09.496 --> 00:00:13.739
+Me gusta lo que veo. La portada explica qué vas a hacer, y arriba están los tres
+
+4
+00:00:13.769 --> 00:00:14.059
+pasos.
+
+5
+00:00:14.470 --> 00:00:18.864
+Empiezo. El caso es una prevalencia muy baja, del cero coma cinco por ciento. Y
+
+6
+00:00:18.894 --> 00:00:22.505
+antes de enseñarme nada, me pregunta qué valor predictivo espero.
+
+7
+00:00:22.916 --> 00:00:27.440
+Contesto lo que contestarían casi todos: ochenta por ciento. Y pulso «registrar».
+
+8
+00:00:27.851 --> 00:00:32.236
+Qué raro. No lo ha registrado. Tengo que pulsarlo dos veces. Me lo apunto.
+
+9
+00:00:32.647 --> 00:00:34.622
+Ahora sí. Y continúo al paso dos.
+
+10
+00:00:35.032 --> 00:00:39.414
+No pasa nada. Lo pulso de nuevo… y nada. El botón más importante de la pantalla no
+
+11
+00:00:39.444 --> 00:00:39.898
+funciona.
+
+12
+00:00:40.309 --> 00:00:44.565
+Quince pruebas superadas, un cuatro del crítico, y un estudiante se habría quedado
+
+13
+00:00:44.595 --> 00:00:46.656
+aquí atascado. Por eso se prueba a mano.
+
+14
+00:00:48.171 --> 00:00:52.370
+Miro el código, y es un despiste muy humano. Para la app, la pantalla cero es la
+
+15
+00:00:52.400 --> 00:00:56.704
+portada. La IA contó las pantallas desde cero, y todos los botones se quedaron una
+
+16
+00:00:56.734 --> 00:00:57.286
+por detrás.
+
+17
+00:00:57.697 --> 00:00:59.531
+La solución es sumar uno en cada botón.
+
+18
+00:00:59.942 --> 00:01:04.607
+Y lo de pulsar dos veces: la pantalla se redibujaba justo al hacer clic, y el primer
+
+19
+00:01:04.637 --> 00:01:05.446
+clic se perdía.
+
+20
+00:01:05.857 --> 00:01:10.083
+¿Y si no sabes programar? Copias el código en tu asistente de IA y le describes el
+
+21
+00:01:10.113 --> 00:01:14.443
+fallo tal como lo has visto: «pulso continuar al paso dos y se queda en el uno». Con
+
+22
+00:01:14.473 --> 00:01:18.025
+eso basta. Describir bien un fallo no es informática, es observación.
+
+23
+00:01:22.881 --> 00:01:27.493
+En ForjaIA, el código se corrige aquí, en el paso cuatro. Pego la versión buena y
+
+24
+00:01:27.523 --> 00:01:28.582
+aplico los cambios.
+
+25
+00:01:28.993 --> 00:01:32.395
+Y vuelvo a pasar las pruebas, por si al arreglar una cosa he roto otra.
+
+26
+00:01:38.952 --> 00:01:41.381
+Abro la versión corregida y repito el mismo camino.
+
+27
+00:01:41.791 --> 00:01:42.768
+Ahora sí continúa.
+
+28
+00:01:43.895 --> 00:01:48.002
+Y aquí está el golpe. Yo esperaba un ochenta por ciento. El valor real es un tres
+
+29
+00:01:48.032 --> 00:01:48.564
+coma nueve.
+
+30
+00:01:48.976 --> 00:01:53.263
+Me dice además en qué me he equivocado: ochenta es la sensibilidad. No me corrige;
+
+31
+00:01:53.293 --> 00:01:55.316
+me pregunta quién va en el denominador.
+
+32
+00:01:55.726 --> 00:02:00.361
+Debajo, cada fórmula con sus números. Los he comprobado con mi propia hoja de
+
+33
+00:02:00.391 --> 00:02:02.299
+cálculo, uno a uno, y coinciden.
+
+34
+00:02:02.710 --> 00:02:07.018
+Ese paso no te lo puedes saltar. Si una app docente calcula, alguien que sabe tiene
+
+35
+00:02:07.048 --> 00:02:08.273
+que rehacer las cuentas.
+
+36
+00:02:08.684 --> 00:02:13.214
+Y esto es lo que yo quería enseñar. Muevo la prevalencia: con un cinco por ciento,
+
+37
+00:02:13.244 --> 00:02:17.885
+el valor predictivo sube al treinta. Con un veinte, al sesenta y siete. La prueba es
+
+38
+00:02:17.915 --> 00:02:19.831
+la misma. Ha cambiado la población.
